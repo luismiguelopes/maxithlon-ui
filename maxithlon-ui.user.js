@@ -152,7 +152,7 @@
       dvLast10: 'Last 10 weeks',
       modRelays: 'Relays', rlAvg: 'Average', rlLegend: 'Average of the four runners, without the substitute (S). Skills colored from 0 to 20.',
       modDevel: 'Training results', dvWeek: 'Last week', dvPrevWeek: 'Week before', dvSeason: (n) => `Season ${n}`, dvAll: 'All', dvUp: 'Rises', dvDown: 'Drops', dvSW: (s, w) => `Season ${s}, week ${w}`, dvPerWeek: 'Rises and drops per week', dvPerWeekAvg: (n) => `${n} rises per week`, dvBySkill: 'By skill', dvByAth: 'By athlete', dvAthUp: 'Athletes who rose', dvSearch: 'Athlete or skill…', dvEmpty: 'No training results for this filter.', dvCsvFile: 'training-results',
-      ovTitle: 'Training overview', ovTrains: 'Train this week', ovCoach: 'With a coach', ovRisk: 'Fan risk', ovWatch: 'Needs attention', ovOk: 'all fine', ovShow: 'Training overview', ovHide: 'Hide', ovRowT: 'Click to show only this group', ovNoTrain: 'not training', ovRiskT: 'fewer than 5 events in 10 weeks',
+      ovNoneTrain: 'Nobody trains this week', ovTitle: 'Training overview', ovTrains: 'Train this week', ovCoach: 'With a coach', ovRisk: 'Fan risk', ovWatch: 'Needs attention', ovOk: 'all fine', ovShow: 'Training overview', ovHide: 'Hide', ovRowT: 'Click to show only this group', ovNoTrain: 'not training', ovRiskT: 'fewer than 5 events in 10 weeks',
       cmpCol: 'Cmp', cmpColT: 'Select up to 4 athletes to compare their skills', cmpTitle: 'Comparison', cmpPick: 'Tick one more athlete in the table to compare.', cmpClear: 'Clear', cmpSkill: 'Skill', cmpMixed: 'Specialty skills differ between groups',
       modAthDevel: 'Athlete development', ahChanges: 'Changes', ahNet: 'Net change', ahLast: 'Last change', ahChart: 'Skill history', ahChartS: 'value after each week with a change', ahStart: 'Start', ahLatest: 'Latest', ahBefore: 'before', ahEmpty: 'No skill changes recorded for this athlete yet.', ahKeyT: 'Hover or click a skill to pick out its line',
     },
@@ -217,7 +217,7 @@
       dvLast10: 'Últimas 10 semanas',
       modRelays: 'Estafetas', rlAvg: 'Média', rlLegend: 'Média dos quatro atletas, sem o suplente (S). Habilidades coloridas de 0 a 20.',
       modDevel: 'Resultados dos treinos', dvWeek: 'Última semana', dvPrevWeek: 'Semana anterior', dvSeason: (n) => `Época ${n}`, dvAll: 'Todas', dvUp: 'Subidas', dvDown: 'Descidas', dvSW: (s, w) => `Época ${s}, semana ${w}`, dvPerWeek: 'Subidas e descidas por semana', dvPerWeekAvg: (n) => `${n} subidas por semana`, dvBySkill: 'Por habilidade', dvByAth: 'Por atleta', dvAthUp: 'Atletas que subiram', dvSearch: 'Atleta ou habilidade…', dvEmpty: 'Nenhum resultado de treino com este filtro.', dvCsvFile: 'resultados-treinos',
-      ovTitle: 'Resumo do treino', ovTrains: 'Treinam esta semana', ovCoach: 'Com treinador', ovRisk: 'Risco de adeptos', ovWatch: 'A ter em atenção', ovOk: 'tudo bem', ovShow: 'Resumo do treino', ovHide: 'Esconder', ovRowT: 'Clica para ver só este grupo', ovNoTrain: 'não treina', ovRiskT: 'menos de 5 provas em 10 semanas',
+      ovNoneTrain: 'Ninguém treina esta semana', ovTitle: 'Resumo do treino', ovTrains: 'Treinam esta semana', ovCoach: 'Com treinador', ovRisk: 'Risco de adeptos', ovWatch: 'A ter em atenção', ovOk: 'tudo bem', ovShow: 'Resumo do treino', ovHide: 'Esconder', ovRowT: 'Clica para ver só este grupo', ovNoTrain: 'não treina', ovRiskT: 'menos de 5 provas em 10 semanas',
       cmpCol: 'Comp.', cmpColT: 'Escolhe até 4 atletas para comparar as habilidades', cmpTitle: 'Comparação', cmpPick: 'Marca mais um atleta na tabela para comparar.', cmpClear: 'Limpar', cmpSkill: 'Habilidade', cmpMixed: 'As habilidades da especialidade variam entre grupos',
       modAthDevel: 'Evolução do atleta', ahChanges: 'Alterações', ahNet: 'Saldo', ahLast: 'Última alteração', ahChart: 'Histórico das habilidades', ahChartS: 'valor no fim de cada semana com alterações', ahStart: 'Início', ahLatest: 'Mais recente', ahBefore: 'antes', ahEmpty: 'Ainda não há alterações de habilidades registadas para este atleta.', ahKeyT: 'Passa o rato ou clica numa habilidade para destacar a linha',
     },
@@ -282,7 +282,7 @@
       dvLast10: 'Ultime 10 settimane',
       modRelays: 'Staffette', rlAvg: 'Media', rlLegend: 'Media dei quattro atleti, senza la riserva (S). Abilità colorate da 0 a 20.',
       modDevel: 'Risultati allenamenti', dvWeek: 'Ultima settimana', dvPrevWeek: 'Settimana precedente', dvSeason: (n) => `Stagione ${n}`, dvAll: 'Tutte', dvUp: 'Aumenti', dvDown: 'Cali', dvSW: (s, w) => `Stagione ${s}, settimana ${w}`, dvPerWeek: 'Aumenti e cali per settimana', dvPerWeekAvg: (n) => `${n} aumenti a settimana`, dvBySkill: 'Per abilità', dvByAth: 'Per atleta', dvAthUp: 'Atleti migliorati', dvSearch: 'Atleta o abilità…', dvEmpty: 'Nessun risultato con questo filtro.', dvCsvFile: 'risultati-allenamenti',
-      ovTitle: 'Panoramica allenamento', ovTrains: 'Si allenano questa settimana', ovCoach: 'Con allenatore', ovRisk: 'Rischio tifosi', ovWatch: "Da tenere d'occhio", ovOk: 'tutto ok', ovShow: 'Panoramica allenamento', ovHide: 'Nascondi', ovRowT: 'Clicca per vedere solo questo gruppo', ovNoTrain: 'non si allena', ovRiskT: 'meno di 5 gare in 10 settimane',
+      ovNoneTrain: 'Nessuno si allena questa settimana', ovTitle: 'Panoramica allenamento', ovTrains: 'Si allenano questa settimana', ovCoach: 'Con allenatore', ovRisk: 'Rischio tifosi', ovWatch: "Da tenere d'occhio", ovOk: 'tutto ok', ovShow: 'Panoramica allenamento', ovHide: 'Nascondi', ovRowT: 'Clicca per vedere solo questo gruppo', ovNoTrain: 'non si allena', ovRiskT: 'meno di 5 gare in 10 settimane',
       cmpCol: 'Conf.', cmpColT: 'Seleziona fino a 4 atleti per confrontarne le abilità', cmpTitle: 'Confronto', cmpPick: 'Seleziona un altro atleta nella tabella per confrontare.', cmpClear: 'Pulisci', cmpSkill: 'Abilità', cmpMixed: 'Le abilità di specialità cambiano tra i gruppi',
       modAthDevel: 'Sviluppo atleta', ahChanges: 'Variazioni', ahNet: 'Saldo', ahLast: 'Ultima variazione', ahChart: 'Storico abilità', ahChartS: 'valore a fine settimana con variazioni', ahStart: 'Inizio', ahLatest: 'Più recente', ahBefore: 'prima', ahEmpty: 'Nessuna variazione di abilità registrata per questo atleta.', ahKeyT: "Passa o clicca su un'abilità per evidenziarne la linea",
     },
@@ -347,7 +347,7 @@
       dvLast10: 'Últimas 10 semanas',
       modRelays: 'Relevos', rlAvg: 'Media', rlLegend: 'Media de los cuatro atletas, sin el suplente (S). Habilidades coloreadas de 0 a 20.',
       modDevel: 'Resultados de entrenamientos', dvWeek: 'Última semana', dvPrevWeek: 'Semana anterior', dvSeason: (n) => `Temporada ${n}`, dvAll: 'Todas', dvUp: 'Subidas', dvDown: 'Bajadas', dvSW: (s, w) => `Temporada ${s}, semana ${w}`, dvPerWeek: 'Subidas y bajadas por semana', dvPerWeekAvg: (n) => `${n} subidas por semana`, dvBySkill: 'Por habilidad', dvByAth: 'Por atleta', dvAthUp: 'Atletas que subieron', dvSearch: 'Atleta o habilidad…', dvEmpty: 'Ningún resultado con este filtro.', dvCsvFile: 'resultados-entrenamientos',
-      ovTitle: 'Resumen del entrenamiento', ovTrains: 'Entrenan esta semana', ovCoach: 'Con entrenador', ovRisk: 'Riesgo de aficionados', ovWatch: 'A vigilar', ovOk: 'todo bien', ovShow: 'Resumen del entrenamiento', ovHide: 'Ocultar', ovRowT: 'Haz clic para ver solo este grupo', ovNoTrain: 'no entrena', ovRiskT: 'menos de 5 pruebas en 10 semanas',
+      ovNoneTrain: 'Nadie entrena esta semana', ovTitle: 'Resumen del entrenamiento', ovTrains: 'Entrenan esta semana', ovCoach: 'Con entrenador', ovRisk: 'Riesgo de aficionados', ovWatch: 'A vigilar', ovOk: 'todo bien', ovShow: 'Resumen del entrenamiento', ovHide: 'Ocultar', ovRowT: 'Haz clic para ver solo este grupo', ovNoTrain: 'no entrena', ovRiskT: 'menos de 5 pruebas en 10 semanas',
       cmpCol: 'Comp.', cmpColT: 'Elige hasta 4 atletas para comparar sus habilidades', cmpTitle: 'Comparación', cmpPick: 'Marca otro atleta en la tabla para comparar.', cmpClear: 'Limpiar', cmpSkill: 'Habilidad', cmpMixed: 'Las habilidades de especialidad cambian entre grupos',
       modAthDevel: 'Evolución del atleta', ahChanges: 'Cambios', ahNet: 'Saldo', ahLast: 'Último cambio', ahChart: 'Historial de habilidades', ahChartS: 'valor al final de cada semana con cambios', ahStart: 'Inicio', ahLatest: 'Más reciente', ahBefore: 'antes', ahEmpty: 'Aún no hay cambios de habilidades para este atleta.', ahKeyT: 'Pasa el ratón o haz clic en una habilidad para resaltar su línea',
     },
@@ -412,7 +412,7 @@
       dvLast10: '10 dernières semaines',
       modRelays: 'Relais', rlAvg: 'Moyenne', rlLegend: 'Moyenne des quatre athlètes, sans le remplaçant (S). Compétences colorées de 0 à 20.',
       modDevel: "Résultats d'entraînement", dvWeek: 'Dernière semaine', dvPrevWeek: 'Semaine précédente', dvSeason: (n) => `Saison ${n}`, dvAll: 'Toutes', dvUp: 'Hausses', dvDown: 'Baisses', dvSW: (s, w) => `Saison ${s}, semaine ${w}`, dvPerWeek: 'Hausses et baisses par semaine', dvPerWeekAvg: (n) => `${n} hausses par semaine`, dvBySkill: 'Par compétence', dvByAth: 'Par athlète', dvAthUp: 'Athlètes en progrès', dvSearch: 'Athlète ou compétence…', dvEmpty: 'Aucun résultat pour ce filtre.', dvCsvFile: 'resultats-entrainement',
-      ovTitle: "Aperçu de l'entraînement", ovTrains: "S'entraînent cette semaine", ovCoach: 'Avec entraîneur', ovRisk: 'Risque de supporters', ovWatch: 'À surveiller', ovOk: 'tout va bien', ovShow: "Aperçu de l'entraînement", ovHide: 'Masquer', ovRowT: 'Cliquer pour ne voir que ce groupe', ovNoTrain: "ne s'entraîne pas", ovRiskT: 'moins de 5 épreuves en 10 semaines',
+      ovNoneTrain: "Personne ne s'entraîne cette semaine", ovTitle: "Aperçu de l'entraînement", ovTrains: "S'entraînent cette semaine", ovCoach: 'Avec entraîneur', ovRisk: 'Risque de supporters', ovWatch: 'À surveiller', ovOk: 'tout va bien', ovShow: "Aperçu de l'entraînement", ovHide: 'Masquer', ovRowT: 'Cliquer pour ne voir que ce groupe', ovNoTrain: "ne s'entraîne pas", ovRiskT: 'moins de 5 épreuves en 10 semaines',
       cmpCol: 'Comp.', cmpColT: "Choisir jusqu'à 4 athlètes pour comparer leurs compétences", cmpTitle: 'Comparaison', cmpPick: 'Cochez un autre athlète dans le tableau pour comparer.', cmpClear: 'Effacer', cmpSkill: 'Compétence', cmpMixed: 'Les compétences de spécialité diffèrent selon le groupe',
       modAthDevel: "Évolution de l'athlète", ahChanges: 'Changements', ahNet: 'Solde', ahLast: 'Dernier changement', ahChart: 'Historique des compétences', ahChartS: 'valeur en fin de semaine avec changements', ahStart: 'Début', ahLatest: 'Plus récent', ahBefore: 'avant', ahEmpty: 'Aucun changement de compétence enregistré pour cet athlète.', ahKeyT: 'Survolez ou cliquez une compétence pour mettre sa ligne en avant',
     },
@@ -477,7 +477,7 @@
       dvLast10: 'Letzte 10 Wochen',
       modRelays: 'Staffeln', rlAvg: 'Schnitt', rlLegend: 'Schnitt der vier Läufer, ohne Ersatz (S). Fähigkeiten von 0 bis 20 eingefärbt.',
       modDevel: 'Trainingsergebnisse', dvWeek: 'Letzte Woche', dvPrevWeek: 'Vorwoche', dvSeason: (n) => `Saison ${n}`, dvAll: 'Alle', dvUp: 'Anstiege', dvDown: 'Rückgänge', dvSW: (s, w) => `Saison ${s}, Woche ${w}`, dvPerWeek: 'Anstiege und Rückgänge pro Woche', dvPerWeekAvg: (n) => `${n} Anstiege pro Woche`, dvBySkill: 'Nach Fähigkeit', dvByAth: 'Nach Athlet', dvAthUp: 'Athleten mit Anstieg', dvSearch: 'Athlet oder Fähigkeit…', dvEmpty: 'Keine Ergebnisse für diesen Filter.', dvCsvFile: 'trainingsergebnisse',
-      ovTitle: 'Trainingsübersicht', ovTrains: 'Trainieren diese Woche', ovCoach: 'Mit Trainer', ovRisk: 'Fan-Risiko', ovWatch: 'Im Blick behalten', ovOk: 'alles gut', ovShow: 'Trainingsübersicht', ovHide: 'Ausblenden', ovRowT: 'Klicken, um nur diese Gruppe zu zeigen', ovNoTrain: 'trainiert nicht', ovRiskT: 'weniger als 5 Wettkämpfe in 10 Wochen',
+      ovNoneTrain: 'Niemand trainiert diese Woche', ovTitle: 'Trainingsübersicht', ovTrains: 'Trainieren diese Woche', ovCoach: 'Mit Trainer', ovRisk: 'Fan-Risiko', ovWatch: 'Im Blick behalten', ovOk: 'alles gut', ovShow: 'Trainingsübersicht', ovHide: 'Ausblenden', ovRowT: 'Klicken, um nur diese Gruppe zu zeigen', ovNoTrain: 'trainiert nicht', ovRiskT: 'weniger als 5 Wettkämpfe in 10 Wochen',
       cmpCol: 'Vgl.', cmpColT: 'Bis zu 4 Athleten auswählen, um ihre Fähigkeiten zu vergleichen', cmpTitle: 'Vergleich', cmpPick: 'Noch einen Athleten in der Tabelle ankreuzen, um zu vergleichen.', cmpClear: 'Leeren', cmpSkill: 'Fähigkeit', cmpMixed: 'Die Spezialfähigkeiten unterscheiden sich je nach Gruppe',
       modAthDevel: 'Athletenentwicklung', ahChanges: 'Änderungen', ahNet: 'Saldo', ahLast: 'Letzte Änderung', ahChart: 'Fähigkeitsverlauf', ahChartS: 'Wert am Ende jeder Woche mit Änderung', ahStart: 'Anfang', ahLatest: 'Neueste', ahBefore: 'vorher', ahEmpty: 'Für diesen Athleten sind noch keine Änderungen erfasst.', ahKeyT: 'Fähigkeit überfahren oder anklicken, um ihre Linie hervorzuheben',
     },
@@ -1154,6 +1154,7 @@ html.mx-dark .mxah .ln-g{--c2:color-mix(in srgb,var(--c) 62%,#fff);} html.mx-dar
 .mxr-ov-who a.risk{background:color-mix(in srgb,var(--bad) 16%,transparent);color:var(--text)!important;}
 .mxr-ov-who a:hover{color:var(--accent)!important;}
 .mxr-ov-ok{color:var(--muted);font-size:12.5px;}
+.mxr-ov-all{font-size:11.5px;padding:1px 8px;border-radius:999px;border:1px dashed var(--warn);color:var(--muted);cursor:help;white-space:nowrap;}
 input.mxr-cmp{cursor:pointer;width:15px;height:15px;margin:0;vertical-align:middle;}
 .mxr-cmp{margin-bottom:12px!important;}
 .mxr-cmp-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:10px;}
@@ -1908,7 +1909,12 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
         const rs = rows.filter((r) => r.gi === g.gi);
         if (!rs.length) return null;
         const noTr = rs.filter((r) => !r.trainOk), risk = noEv ? [] : rs.filter((r) => r.evRisk), noCo = rs.filter((r) => !r.coach);
-        const watch = [...who(noTr, 'no', (r) => t('ovNoTrain') + (r.trainTip ? ': ' + r.trainTip : '')), ...who(risk.filter((r) => r.trainOk), 'risk', (r) => r.evTip || t('ovRiskT'))];
+        // a whole group off training gets one note with the site's reasons, not every name
+        const allOff = noTr.length === rs.length && rs.length > 1;
+        const watch = [
+          allOff ? h('span', { class: 'mxr-ov-all', title: [...new Set(noTr.map((r) => r.trainTip))].join('\n') }, t('ovNoneTrain')) : null,
+          ...(allOff ? [] : who(noTr, 'no', (r) => t('ovNoTrain') + (r.trainTip ? ': ' + r.trainTip : ''))),
+          ...who(risk.filter((r) => allOff || r.trainOk), 'risk', (r) => r.evTip || t('ovRiskT'))].filter(Boolean);
         return h('tr', { class: 'click' + (st.grp === g.name ? ' on' : ''), title: t('ovRowT'), onclick: (e) => { if (e.target.closest('a')) return; st.grp = st.grp === g.name ? 'all' : g.name; save(); render(); } },
           h('td', { class: 'l' }, h('span', { class: 'mxr-grp', style: { background: g.color + '22', color: g.color } }, g.name)),
           h('td', {}, fmt(rs.length)),
