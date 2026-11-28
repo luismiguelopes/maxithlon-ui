@@ -2,6 +2,13 @@
 
 All notable changes to Maxithlon UI+. Versions follow [semver](https://semver.org/): fixes bump the patch number, new features bump the minor number.
 
+## [1.13.0] — 2026-11-28
+
+### Added
+- Athlete development page as a dashboard: a step chart of each skill's value after every week with a change, starting from the value before the first recorded change (hover or click a skill in the legend to pick out its line, hover a point for that week's changes); tiles for rises and drops overall and this season, the net change and the last change; a table per skill with the first and latest values, the net change, rises, drops and the week of the last change. "Show original" brings back the site's table.
+- Athletes list: a training overview per group, with how many athletes train this week and have a coach as bars, how many are at risk of losing fans, and the athletes to keep an eye on (not training, or fewer than 5 events in 10 weeks). When a whole group is off training it shows one note with the site's reasons. Click a group to filter the table; the overview can be hidden.
+- Athletes list: tick up to 4 athletes to compare them. Their radars are drawn on top of each other, next to a table with MAXID, age, form, commitment, the 8 skills colored 0–20 and the total, with the best value in each row highlighted. The pick is kept between visits.
+
 ## [1.12.0] — 2026-11-26
 
 ### Added

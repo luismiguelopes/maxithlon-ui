@@ -2,7 +2,7 @@
 
 Planned work for Maxithlon UI+. Items are grouped by milestone, roughly in priority order. The scope rule never changes: UI+ only changes **presentation**. It does not submit forms, automate actions or work around game rules.
 
-Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**, **market search results**, **finances**, **last transactions**, **home**, **league table**, **league charts**, **calendars** and **competition search** **coaches**, **training results**, **academy athletes** and **relays**. Every other page gets the theme, colors, icons, collapsible intro, footer and right column styles so far.
+Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**, **market search results**, **finances**, **last transactions**, **home**, **league table**, **league charts**, **calendars** and **competition search** **coaches**, **training results**, **academy athletes**, **relays** and **athlete development**. Every other page gets the theme, colors, icons, collapsible intro, footer and right column styles so far.
 
 ## Done
 
@@ -17,6 +17,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 - **1.10:** league charts redrawn in the theme; competition search as a filter bar; athlete radar average in any site language.
 - **1.11:** coaches as cards per group, with their load, skills against the group average, coverage and their athletes.
 - **1.12:** training results dashboard; academy athletes with the roster panel; relays as team cards; the site's newer pages (staff) at full width.
+- **1.13:** athlete development as a skill history chart; athlete comparison (radar overlay) and a training overview on the Athletes list.
 
 ## 1.7 — Robustness and languages (left over)
 
@@ -54,9 +55,9 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 
 ## 1.13 — Athlete insights
 
-- [ ] Skill history chart from the athlete development page (`atleta_sviluppo.php`), if the data is on the page.
-- [ ] Side-by-side comparison of two or more athletes (radar overlay).
-- [ ] Training overview: who trains this week, coach coverage per group, athletes at risk of losing fans.
+- [x] Skill history chart from the athlete development page (`atleta_sviluppo.php`): the page is a log of changes, drawn as one step line per skill.
+- [x] Side-by-side comparison of up to 4 athletes on the Athletes list (radar overlay and a skill table).
+- [x] Training overview on the Athletes list: who trains this week, coach coverage per group, athletes at risk of losing fans.
 
 ## Later / ideas
 
