@@ -1131,6 +1131,7 @@ svg.mxf-days text.cur{fill:var(--accent);font-weight:700;}
 @media (max-width:900px){.mxd-two{grid-template-columns:1fr;}}
 /* ---------- athlete insights (1.13) ---------- */
 .mx-hide-orig-ah > table.results{display:none!important;}
+.mxah{clear:both;}
 .mxah .mx-gr svg{min-width:520px;max-height:300px;}
 .mxah svg text.cur{fill:var(--accent);font-weight:700;}
 .mxah .ln-g .dt{fill:var(--c);stroke:var(--surface);stroke-width:1.2;transition:opacity .15s;}
@@ -1931,7 +1932,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
       const sel = st.cmp.map((id) => rows.find((r) => rid(r) === id)).filter(Boolean);
       const clear = h('button', { class: 'mx-btn', onclick: () => { st.cmp = []; save(); render(); } }, t('cmpClear'));
       const chips = sel.map((r, i) => h('span', { class: 'mxr-cmp-chip', style: { '--c': CMP_COLORS[i] } }, h('i', {}), r.href ? h('a', { href: r.href }, r.name) : r.name,
-        h('button', { title: t('palClose'), onclick: () => toggleCmp(r) }, '×')));
+        h('button', { class: 'mx-x', title: t('palClose'), onclick: () => toggleCmp(r) }, '×')));
       const head = h('div', { class: 'mxr-cmp-head' }, chips, h('span', { class: 'sp' }), clear);
       if (sel.length < 2) return h('div', { class: 'mx-card mxr-cmp' }, sectionTitle(t('cmpTitle')), head, h('div', { class: 'mxr-ov-ok' }, t('cmpPick')));
       const sameGrp = sel.every((r) => r.gi === sel[0].gi);
@@ -3815,7 +3816,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
         return g;
       });
       const focus = (i) => { svg.classList.toggle('focus', i >= 0); paths.forEach((p, k) => p.classList.toggle('on', k === i)); if (i >= 0) svg.append(paths[i]); };
-      const key = h('div', { class: 'mx-gr-key', title: t('ahKeyT') }, skills.map((s, i) => h('button', { class: st.focus === i ? 'on' : '', title: s.name, style: `--c:${s.color}`,
+      const key = h('div', { class: 'mx-gr-key', title: t('ahKeyT') }, skills.map((s, i) => h('button', { class: 'mx-key' + (st.focus === i ? ' on' : ''), title: s.name, style: `--c:${s.color}`,
         onmouseenter: () => focus(i), onmouseleave: () => focus(st.focus),
         onclick: () => { st.focus = st.focus === i ? -1 : i; key.querySelectorAll('button').forEach((b, k) => b.classList.toggle('on', k === st.focus)); focus(st.focus); } },
       h('i', {}), h('span', {}, s.name))));
@@ -3843,7 +3844,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
         h('div', { class: 'mx-tiles' },
           tile(t('ahChanges'), upDown(ev), nameA ? nameA.textContent.trim() : null),
           tile(t('dvSeason', lastSeason), upDown(se)),
-          tile(t('ahNet'), deltaBadge(net), t('dvSW', Math.floor(keys[0] / 100), keys[0] % 100) + ' →', { cls: net > 0 ? 'good' : net < 0 ? 'bad' : '' }),
+          tile(t('ahNet'), deltaBadge(net), t('ahStart') + ': ' + swT(keys[0]), { cls: net > 0 ? 'good' : net < 0 ? 'bad' : '' }),
           tile(t('ahLast'), sw(lastEv.key), `${lastEv.skill}: ${lastEv.from} → ${lastEv.to}`)),
         chart(),
         h('div', { class: 'mx-card' }, sectionTitle(t('dvBySkill')), h('div', { class: 'mx-table-wrap' }, table)),
