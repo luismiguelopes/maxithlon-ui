@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Maxithlon UI+
 // @namespace    v3mpire.maxithlon.uiplus
-// @version      1.12.0
+// @version      1.13.0
 // @description  A modern interface for Maxithlon: dark/light theme, wide layout, roster dashboard with filters and heat map, athlete skill radar and a command palette (Ctrl+K). Works with any site language.
 // @description:pt  Uma interface moderna para o Maxithlon: tema escuro/claro, layout largo, painel do plantel com filtros e mapa de calor, radar de habilidades do atleta e paleta de comandos (Ctrl+K). Funciona com qualquer língua do site.
 // @description:it  Un'interfaccia moderna per Maxithlon: tema scuro/chiaro, layout ampio, pannelli per rosa, mercato e finanze, radar delle abilità e palette dei comandi (Ctrl+K). Funziona con qualsiasi lingua del sito.
@@ -152,6 +152,9 @@
       dvLast10: 'Last 10 weeks',
       modRelays: 'Relays', rlAvg: 'Average', rlLegend: 'Average of the four runners, without the substitute (S). Skills colored from 0 to 20.',
       modDevel: 'Training results', dvWeek: 'Last week', dvPrevWeek: 'Week before', dvSeason: (n) => `Season ${n}`, dvAll: 'All', dvUp: 'Rises', dvDown: 'Drops', dvSW: (s, w) => `Season ${s}, week ${w}`, dvPerWeek: 'Rises and drops per week', dvPerWeekAvg: (n) => `${n} rises per week`, dvBySkill: 'By skill', dvByAth: 'By athlete', dvAthUp: 'Athletes who rose', dvSearch: 'Athlete or skill…', dvEmpty: 'No training results for this filter.', dvCsvFile: 'training-results',
+      ovTitle: 'Training overview', ovTrains: 'Train this week', ovCoach: 'With a coach', ovRisk: 'Fan risk', ovWatch: 'Needs attention', ovOk: 'all fine', ovShow: 'Training overview', ovHide: 'Hide', ovRowT: 'Click to show only this group', ovNoTrain: 'not training', ovRiskT: 'fewer than 5 events in 10 weeks',
+      cmpCol: 'Cmp', cmpColT: 'Select up to 4 athletes to compare their skills', cmpTitle: 'Comparison', cmpPick: 'Tick one more athlete in the table to compare.', cmpClear: 'Clear', cmpSkill: 'Skill', cmpMixed: 'Specialty skills differ between groups',
+      modAthDevel: 'Athlete development', ahChanges: 'Changes', ahNet: 'Net change', ahLast: 'Last change', ahChart: 'Skill history', ahChartS: 'value after each week with a change', ahStart: 'Start', ahLatest: 'Latest', ahBefore: 'before', ahEmpty: 'No skill changes recorded for this athlete yet.', ahKeyT: 'Hover or click a skill to pick out its line',
     },
     pt: {
       palette: 'Paleta de comandos (Ctrl+K ou /)', toLight: 'Mudar para tema claro', toDark: 'Mudar para tema escuro',
@@ -214,6 +217,9 @@
       dvLast10: 'Últimas 10 semanas',
       modRelays: 'Estafetas', rlAvg: 'Média', rlLegend: 'Média dos quatro atletas, sem o suplente (S). Habilidades coloridas de 0 a 20.',
       modDevel: 'Resultados dos treinos', dvWeek: 'Última semana', dvPrevWeek: 'Semana anterior', dvSeason: (n) => `Época ${n}`, dvAll: 'Todas', dvUp: 'Subidas', dvDown: 'Descidas', dvSW: (s, w) => `Época ${s}, semana ${w}`, dvPerWeek: 'Subidas e descidas por semana', dvPerWeekAvg: (n) => `${n} subidas por semana`, dvBySkill: 'Por habilidade', dvByAth: 'Por atleta', dvAthUp: 'Atletas que subiram', dvSearch: 'Atleta ou habilidade…', dvEmpty: 'Nenhum resultado de treino com este filtro.', dvCsvFile: 'resultados-treinos',
+      ovTitle: 'Resumo do treino', ovTrains: 'Treinam esta semana', ovCoach: 'Com treinador', ovRisk: 'Risco de adeptos', ovWatch: 'A ter em atenção', ovOk: 'tudo bem', ovShow: 'Resumo do treino', ovHide: 'Esconder', ovRowT: 'Clica para ver só este grupo', ovNoTrain: 'não treina', ovRiskT: 'menos de 5 provas em 10 semanas',
+      cmpCol: 'Comp.', cmpColT: 'Escolhe até 4 atletas para comparar as habilidades', cmpTitle: 'Comparação', cmpPick: 'Marca mais um atleta na tabela para comparar.', cmpClear: 'Limpar', cmpSkill: 'Habilidade', cmpMixed: 'As habilidades da especialidade variam entre grupos',
+      modAthDevel: 'Evolução do atleta', ahChanges: 'Alterações', ahNet: 'Saldo', ahLast: 'Última alteração', ahChart: 'Histórico das habilidades', ahChartS: 'valor no fim de cada semana com alterações', ahStart: 'Início', ahLatest: 'Mais recente', ahBefore: 'antes', ahEmpty: 'Ainda não há alterações de habilidades registadas para este atleta.', ahKeyT: 'Passa o rato ou clica numa habilidade para destacar a linha',
     },
     it: {
       palette: 'Palette dei comandi (Ctrl+K o /)', toLight: 'Passa al tema chiaro', toDark: 'Passa al tema scuro',
@@ -276,6 +282,9 @@
       dvLast10: 'Ultime 10 settimane',
       modRelays: 'Staffette', rlAvg: 'Media', rlLegend: 'Media dei quattro atleti, senza la riserva (S). Abilità colorate da 0 a 20.',
       modDevel: 'Risultati allenamenti', dvWeek: 'Ultima settimana', dvPrevWeek: 'Settimana precedente', dvSeason: (n) => `Stagione ${n}`, dvAll: 'Tutte', dvUp: 'Aumenti', dvDown: 'Cali', dvSW: (s, w) => `Stagione ${s}, settimana ${w}`, dvPerWeek: 'Aumenti e cali per settimana', dvPerWeekAvg: (n) => `${n} aumenti a settimana`, dvBySkill: 'Per abilità', dvByAth: 'Per atleta', dvAthUp: 'Atleti migliorati', dvSearch: 'Atleta o abilità…', dvEmpty: 'Nessun risultato con questo filtro.', dvCsvFile: 'risultati-allenamenti',
+      ovTitle: 'Panoramica allenamento', ovTrains: 'Si allenano questa settimana', ovCoach: 'Con allenatore', ovRisk: 'Rischio tifosi', ovWatch: "Da tenere d'occhio", ovOk: 'tutto ok', ovShow: 'Panoramica allenamento', ovHide: 'Nascondi', ovRowT: 'Clicca per vedere solo questo gruppo', ovNoTrain: 'non si allena', ovRiskT: 'meno di 5 gare in 10 settimane',
+      cmpCol: 'Conf.', cmpColT: 'Seleziona fino a 4 atleti per confrontarne le abilità', cmpTitle: 'Confronto', cmpPick: 'Seleziona un altro atleta nella tabella per confrontare.', cmpClear: 'Pulisci', cmpSkill: 'Abilità', cmpMixed: 'Le abilità di specialità cambiano tra i gruppi',
+      modAthDevel: 'Sviluppo atleta', ahChanges: 'Variazioni', ahNet: 'Saldo', ahLast: 'Ultima variazione', ahChart: 'Storico abilità', ahChartS: 'valore a fine settimana con variazioni', ahStart: 'Inizio', ahLatest: 'Più recente', ahBefore: 'prima', ahEmpty: 'Nessuna variazione di abilità registrata per questo atleta.', ahKeyT: "Passa o clicca su un'abilità per evidenziarne la linea",
     },
     es: {
       palette: 'Paleta de comandos (Ctrl+K o /)', toLight: 'Cambiar a tema claro', toDark: 'Cambiar a tema oscuro',
@@ -338,6 +347,9 @@
       dvLast10: 'Últimas 10 semanas',
       modRelays: 'Relevos', rlAvg: 'Media', rlLegend: 'Media de los cuatro atletas, sin el suplente (S). Habilidades coloreadas de 0 a 20.',
       modDevel: 'Resultados de entrenamientos', dvWeek: 'Última semana', dvPrevWeek: 'Semana anterior', dvSeason: (n) => `Temporada ${n}`, dvAll: 'Todas', dvUp: 'Subidas', dvDown: 'Bajadas', dvSW: (s, w) => `Temporada ${s}, semana ${w}`, dvPerWeek: 'Subidas y bajadas por semana', dvPerWeekAvg: (n) => `${n} subidas por semana`, dvBySkill: 'Por habilidad', dvByAth: 'Por atleta', dvAthUp: 'Atletas que subieron', dvSearch: 'Atleta o habilidad…', dvEmpty: 'Ningún resultado con este filtro.', dvCsvFile: 'resultados-entrenamientos',
+      ovTitle: 'Resumen del entrenamiento', ovTrains: 'Entrenan esta semana', ovCoach: 'Con entrenador', ovRisk: 'Riesgo de aficionados', ovWatch: 'A vigilar', ovOk: 'todo bien', ovShow: 'Resumen del entrenamiento', ovHide: 'Ocultar', ovRowT: 'Haz clic para ver solo este grupo', ovNoTrain: 'no entrena', ovRiskT: 'menos de 5 pruebas en 10 semanas',
+      cmpCol: 'Comp.', cmpColT: 'Elige hasta 4 atletas para comparar sus habilidades', cmpTitle: 'Comparación', cmpPick: 'Marca otro atleta en la tabla para comparar.', cmpClear: 'Limpiar', cmpSkill: 'Habilidad', cmpMixed: 'Las habilidades de especialidad cambian entre grupos',
+      modAthDevel: 'Evolución del atleta', ahChanges: 'Cambios', ahNet: 'Saldo', ahLast: 'Último cambio', ahChart: 'Historial de habilidades', ahChartS: 'valor al final de cada semana con cambios', ahStart: 'Inicio', ahLatest: 'Más reciente', ahBefore: 'antes', ahEmpty: 'Aún no hay cambios de habilidades para este atleta.', ahKeyT: 'Pasa el ratón o haz clic en una habilidad para resaltar su línea',
     },
     fr: {
       palette: 'Palette de commandes (Ctrl+K ou /)', toLight: 'Passer au thème clair', toDark: 'Passer au thème sombre',
@@ -400,6 +412,9 @@
       dvLast10: '10 dernières semaines',
       modRelays: 'Relais', rlAvg: 'Moyenne', rlLegend: 'Moyenne des quatre athlètes, sans le remplaçant (S). Compétences colorées de 0 à 20.',
       modDevel: "Résultats d'entraînement", dvWeek: 'Dernière semaine', dvPrevWeek: 'Semaine précédente', dvSeason: (n) => `Saison ${n}`, dvAll: 'Toutes', dvUp: 'Hausses', dvDown: 'Baisses', dvSW: (s, w) => `Saison ${s}, semaine ${w}`, dvPerWeek: 'Hausses et baisses par semaine', dvPerWeekAvg: (n) => `${n} hausses par semaine`, dvBySkill: 'Par compétence', dvByAth: 'Par athlète', dvAthUp: 'Athlètes en progrès', dvSearch: 'Athlète ou compétence…', dvEmpty: 'Aucun résultat pour ce filtre.', dvCsvFile: 'resultats-entrainement',
+      ovTitle: "Aperçu de l'entraînement", ovTrains: "S'entraînent cette semaine", ovCoach: 'Avec entraîneur', ovRisk: 'Risque de supporters', ovWatch: 'À surveiller', ovOk: 'tout va bien', ovShow: "Aperçu de l'entraînement", ovHide: 'Masquer', ovRowT: 'Cliquer pour ne voir que ce groupe', ovNoTrain: "ne s'entraîne pas", ovRiskT: 'moins de 5 épreuves en 10 semaines',
+      cmpCol: 'Comp.', cmpColT: "Choisir jusqu'à 4 athlètes pour comparer leurs compétences", cmpTitle: 'Comparaison', cmpPick: 'Cochez un autre athlète dans le tableau pour comparer.', cmpClear: 'Effacer', cmpSkill: 'Compétence', cmpMixed: 'Les compétences de spécialité diffèrent selon le groupe',
+      modAthDevel: "Évolution de l'athlète", ahChanges: 'Changements', ahNet: 'Solde', ahLast: 'Dernier changement', ahChart: 'Historique des compétences', ahChartS: 'valeur en fin de semaine avec changements', ahStart: 'Début', ahLatest: 'Plus récent', ahBefore: 'avant', ahEmpty: 'Aucun changement de compétence enregistré pour cet athlète.', ahKeyT: 'Survolez ou cliquez une compétence pour mettre sa ligne en avant',
     },
     de: {
       palette: 'Befehlspalette (Strg+K oder /)', toLight: 'Zum hellen Design wechseln', toDark: 'Zum dunklen Design wechseln',
@@ -462,6 +477,9 @@
       dvLast10: 'Letzte 10 Wochen',
       modRelays: 'Staffeln', rlAvg: 'Schnitt', rlLegend: 'Schnitt der vier Läufer, ohne Ersatz (S). Fähigkeiten von 0 bis 20 eingefärbt.',
       modDevel: 'Trainingsergebnisse', dvWeek: 'Letzte Woche', dvPrevWeek: 'Vorwoche', dvSeason: (n) => `Saison ${n}`, dvAll: 'Alle', dvUp: 'Anstiege', dvDown: 'Rückgänge', dvSW: (s, w) => `Saison ${s}, Woche ${w}`, dvPerWeek: 'Anstiege und Rückgänge pro Woche', dvPerWeekAvg: (n) => `${n} Anstiege pro Woche`, dvBySkill: 'Nach Fähigkeit', dvByAth: 'Nach Athlet', dvAthUp: 'Athleten mit Anstieg', dvSearch: 'Athlet oder Fähigkeit…', dvEmpty: 'Keine Ergebnisse für diesen Filter.', dvCsvFile: 'trainingsergebnisse',
+      ovTitle: 'Trainingsübersicht', ovTrains: 'Trainieren diese Woche', ovCoach: 'Mit Trainer', ovRisk: 'Fan-Risiko', ovWatch: 'Im Blick behalten', ovOk: 'alles gut', ovShow: 'Trainingsübersicht', ovHide: 'Ausblenden', ovRowT: 'Klicken, um nur diese Gruppe zu zeigen', ovNoTrain: 'trainiert nicht', ovRiskT: 'weniger als 5 Wettkämpfe in 10 Wochen',
+      cmpCol: 'Vgl.', cmpColT: 'Bis zu 4 Athleten auswählen, um ihre Fähigkeiten zu vergleichen', cmpTitle: 'Vergleich', cmpPick: 'Noch einen Athleten in der Tabelle ankreuzen, um zu vergleichen.', cmpClear: 'Leeren', cmpSkill: 'Fähigkeit', cmpMixed: 'Die Spezialfähigkeiten unterscheiden sich je nach Gruppe',
+      modAthDevel: 'Athletenentwicklung', ahChanges: 'Änderungen', ahNet: 'Saldo', ahLast: 'Letzte Änderung', ahChart: 'Fähigkeitsverlauf', ahChartS: 'Wert am Ende jeder Woche mit Änderung', ahStart: 'Anfang', ahLatest: 'Neueste', ahBefore: 'vorher', ahEmpty: 'Für diesen Athleten sind noch keine Änderungen erfasst.', ahKeyT: 'Fähigkeit überfahren oder anklicken, um ihre Linie hervorzuheben',
     },
   };
   const LOCALE = root.lang || navigator.language || 'en';
@@ -1111,6 +1129,43 @@ svg.mxf-days text.cur{fill:var(--accent);font-weight:700;}
 .mxd-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
 .mxd-two > .mx-card{margin:0 0 16px!important;min-width:0;}
 @media (max-width:900px){.mxd-two{grid-template-columns:1fr;}}
+/* ---------- athlete insights (1.13) ---------- */
+.mx-hide-orig-ah > table.results{display:none!important;}
+.mxah .mx-gr svg{min-width:520px;max-height:300px;}
+.mxah svg text.cur{fill:var(--accent);font-weight:700;}
+.mxah .ln-g .dt{fill:var(--c);stroke:var(--surface);stroke-width:1.2;transition:opacity .15s;}
+.mxah svg.focus .ln-g{opacity:.12;} .mxah svg.focus .ln-g.on{opacity:1;} .mxah svg.focus .ln-g.on .ln{opacity:1;stroke-width:3.4;}
+html.mx-dark .mxah .ln-g{--c2:color-mix(in srgb,var(--c) 62%,#fff);} html.mx-dark .mxah .ln-g .ln{stroke:var(--c2);} html.mx-dark .mxah .ln-g .dt{fill:var(--c2);}
+.mxah-sw{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0;}
+.mxah .mx-tile .v .mxf-d{font-size:21px;font-weight:700;}
+.mxr-ov{margin-bottom:12px!important;}
+.mxr-ov .mx-card-a{display:flex;align-items:center;gap:10px;}
+.mxr-ov-off{display:flex;justify-content:flex-end;margin:-4px 0 10px;}
+.mxr-ov tr.click{cursor:pointer;} .mxr-ov tr.click:hover td,.mxr-ov tr.on td{background:var(--surface2);}
+.mxr-ov-frac{display:flex;align-items:center;gap:5px;justify-content:flex-end;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;}
+.mxr-ov-frac b{color:var(--text);font-size:13px;}
+.mxr-ov-frac .trk{width:60px;height:5px;border-radius:9px;background:var(--surface3);overflow:hidden;margin-right:4px;}
+.mxr-ov-frac .trk i{display:block;height:100%;border-radius:9px;background:var(--warn);}
+.mxr-ov-frac.full .trk i{background:var(--good);} .mxr-ov-frac.low .trk i{background:var(--bad);}
+.mxr-ov-who{display:flex;flex-wrap:wrap;gap:4px;}
+.mxr-ov-who a{font-size:11.5px;padding:1px 7px;border-radius:999px;text-decoration:none!important;white-space:nowrap;}
+.mxr-ov-who a.no{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--text)!important;}
+.mxr-ov-who a.risk{background:color-mix(in srgb,var(--bad) 16%,transparent);color:var(--text)!important;}
+.mxr-ov-who a:hover{color:var(--accent)!important;}
+.mxr-ov-ok{color:var(--muted);font-size:12.5px;}
+input.mxr-cmp{cursor:pointer;width:15px;height:15px;margin:0;vertical-align:middle;}
+.mxr-cmp{margin-bottom:12px!important;}
+.mxr-cmp-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:10px;}
+.mxr-cmp-head .sp{flex:1;}
+.mxr-cmp-chip{display:inline-flex;align-items:center;gap:6px;padding:3px 4px 3px 9px;border-radius:999px;border:1px solid var(--border);font-size:12px;}
+.mxr-cmp-chip i{width:9px;height:9px;border-radius:50%;background:var(--c);}
+.mxr-cmp-chip a{color:var(--text)!important;text-decoration:none!important;font-weight:600;}
+.mxr-cmp-chip button{all:unset;cursor:pointer;color:var(--muted);padding:0 5px;border-radius:50%;}
+.mxr-cmp-chip button:hover{color:var(--bad);}
+.mxr-cmp-body{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:16px;align-items:start;}
+.mxr-cmp-radar svg{width:100%;height:auto;display:block;}
+.mxr-cmp td.best{color:var(--good);font-weight:700;}
+@media (max-width:900px){.mxr-cmp-body{grid-template-columns:1fr;}}
 .mxd-skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 18px;}
 .mxd-click{cursor:pointer;border-radius:8px;padding:5px 6px!important;margin:0 -6px;}
 .mxd-click:hover{background:var(--surface2);}
@@ -1683,8 +1738,12 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
     if (!foreignClubPage() && !youthPage) saveRosterAverages(rows, groups);
     const stKey = youthPage ? 'rosterYouth' : 'roster';
 
-    const st = Object.assign({ grp: 'all', gender: 'all', q: '', flags: [], sort: { k: 'maxid', d: -1 }, heat: true, orig: false }, LS.get(stKey, {}));
-    const save = () => LS.set(stKey, { grp: st.grp, gender: st.gender, sort: st.sort, heat: st.heat, flags: st.flags });
+    const st = Object.assign({ grp: 'all', gender: 'all', q: '', flags: [], sort: { k: 'maxid', d: -1 }, heat: true, orig: false, cmp: [], ov: true }, LS.get(stKey, {}));
+    const save = () => LS.set(stKey, { grp: st.grp, gender: st.gender, sort: st.sort, heat: st.heat, flags: st.flags, cmp: st.cmp, ov: st.ov });
+    // athletes picked for the comparison, by id (or name when there is no link); gone ones are dropped
+    const rid = (r) => aidOf(r.href) || r.name;
+    st.cmp = (st.cmp || []).filter((id) => rows.some((r) => rid(r) === id)).slice(0, 4);
+    const CMP_COLORS = ['var(--accent)', '#38bdf8', '#f472d0', '#34d399'];
 
     // no "events in the last 10 weeks" column (the academy): no fan-risk column, filter or tile
     const noEv = rows.every((r) => r.ev == null);
@@ -1707,6 +1766,11 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
       const maxMx = Math.max(1, ...vis.map((r) => r.maxid || 0));
       const maxT = Math.max(1, ...vis.map((r) => r.total || 0));
       return [
+        { k: 'cmp', label: t('cmpCol'), title: t('cmpColT'), sv: (r) => st.cmp.indexOf(rid(r)) + 1 || null, td: (r) => {
+          const i = st.cmp.indexOf(rid(r));
+          return h('input', { type: 'checkbox', class: 'mxr-cmp', checked: i >= 0, disabled: i < 0 && st.cmp.length >= 4, title: t('cmpColT'),
+            style: i >= 0 ? { accentColor: CMP_COLORS[i] } : null, onchange: () => toggleCmp(r) });
+        } },
         { k: 'name', label: t('athlete'), l: true, sv: (r) => r.name, td: (r) => h('div', { class: 'mxr-name' },
           h('span', { class: 'mxr-g ' + r.gender, title: r.gender === 'F' ? t('female') : r.gender === 'M' ? t('male') : '' }),
           r.flagSrc ? h('img', { src: r.flagSrc, title: r.flagTitle, alt: '' }) : null,
@@ -1822,8 +1886,78 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
         tableWrap.replaceChildren(list.length ? tbl : h('div', { class: 'mx-empty-state' }, t('empty')));
       }
 
-      ui.replaceChildren(cards, tools1, tools2, tableWrap, legend);
+      ui.replaceChildren(cards, overview(), tools1, tools2, compare(), tableWrap, legend);
       renderTable();
+    }
+
+    function toggleCmp(r) {
+      const id = rid(r);
+      st.cmp = st.cmp.includes(id) ? st.cmp.filter((x) => x !== id) : [...st.cmp, id].slice(0, 4);
+      save(); render();
+    }
+
+    // Training overview: per group, who trains this week, coach coverage and fan risk
+    function overview() {
+      const toggle = h('button', { class: 'mx-btn', onclick: () => { st.ov = !st.ov; save(); render(); } }, st.ov ? t('ovHide') : t('ovShow'));
+      if (!st.ov) return h('div', { class: 'mxr-ov-off' }, toggle);
+      const frac = (n, tot) => h('div', { class: 'mxr-ov-frac' + (n === tot ? ' full' : n / tot < 0.5 ? ' low' : '') },
+        h('span', { class: 'trk' }, h('i', { style: { width: (tot ? (n / tot) * 100 : 0).toFixed(1) + '%' } })), h('b', {}, fmt(n)), h('span', {}, '/' + fmt(tot)));
+      const who = (list, cls, tip) => list.map((r) => h('a', { class: cls, href: r.href || null, title: tip(r) }, r.name));
+      const body = groups.map((g) => {
+        const rs = rows.filter((r) => r.gi === g.gi);
+        if (!rs.length) return null;
+        const noTr = rs.filter((r) => !r.trainOk), risk = noEv ? [] : rs.filter((r) => r.evRisk), noCo = rs.filter((r) => !r.coach);
+        const watch = [...who(noTr, 'no', (r) => t('ovNoTrain') + (r.trainTip ? ': ' + r.trainTip : '')), ...who(risk.filter((r) => r.trainOk), 'risk', (r) => r.evTip || t('ovRiskT'))];
+        return h('tr', { class: 'click' + (st.grp === g.name ? ' on' : ''), title: t('ovRowT'), onclick: (e) => { if (e.target.closest('a')) return; st.grp = st.grp === g.name ? 'all' : g.name; save(); render(); } },
+          h('td', { class: 'l' }, h('span', { class: 'mxr-grp', style: { background: g.color + '22', color: g.color } }, g.name)),
+          h('td', {}, fmt(rs.length)),
+          h('td', {}, frac(rs.length - noTr.length, rs.length)),
+          h('td', {}, frac(rs.length - noCo.length, rs.length)),
+          noEv ? null : h('td', {}, h('span', { class: 'mx-badge pill ' + (risk.length ? 'bad' : 'good'), title: t('ovRiskT') }, fmt(risk.length))),
+          h('td', { class: 'l' }, watch.length ? h('div', { class: 'mxr-ov-who' }, watch) : h('span', { class: 'mxr-ov-ok' }, t('ovOk'))));
+      });
+      const trains = rows.filter((r) => r.trainOk).length;
+      return h('div', { class: 'mx-card mxr-ov' },
+        sectionTitle(t('ovTitle'), h('span', {}, `${t('ovTrains')}: ${fmt(trains)}/${fmt(rows.length)} `, toggle)),
+        h('div', { class: 'mx-table-wrap' }, h('table', { class: 'mx-table' },
+          h('thead', {}, h('tr', {}, h('th', { class: 'l' }, t('colGroup')), h('th', {}, t('cAthletes')), h('th', {}, t('ovTrains')), h('th', {}, t('ovCoach')),
+            noEv ? null : h('th', { title: t('ovRiskT') }, t('ovRisk')), h('th', { class: 'l' }, t('ovWatch')))),
+          h('tbody', {}, body))));
+    }
+
+    // Comparison of the ticked athletes: radar overlay and a skill table
+    function compare() {
+      if (!st.cmp.length) return null;
+      const sel = st.cmp.map((id) => rows.find((r) => rid(r) === id)).filter(Boolean);
+      const clear = h('button', { class: 'mx-btn', onclick: () => { st.cmp = []; save(); render(); } }, t('cmpClear'));
+      const chips = sel.map((r, i) => h('span', { class: 'mxr-cmp-chip', style: { '--c': CMP_COLORS[i] } }, h('i', {}), r.href ? h('a', { href: r.href }, r.name) : r.name,
+        h('button', { title: t('palClose'), onclick: () => toggleCmp(r) }, '×')));
+      const head = h('div', { class: 'mxr-cmp-head' }, chips, h('span', { class: 'sp' }), clear);
+      if (sel.length < 2) return h('div', { class: 'mx-card mxr-cmp' }, sectionTitle(t('cmpTitle')), head, h('div', { class: 'mxr-ov-ok' }, t('cmpPick')));
+      const sameGrp = sel.every((r) => r.gi === sel[0].gi);
+      const labels = [...lab.base, sameGrp ? sel[0].spec[0] : t('spec1'), sameGrp ? sel[0].spec[1] : t('spec2')];
+      const keys = [...BASE.map((b) => b.k), 's1', 's2'];
+      const svg = radarSvg(labels, sel.map((r, i) => ({ vals: keys.map((k) => r[k].v), color: CMP_COLORS[i], dots: i === 0, label: r.name })));
+      // one row per figure; the best value is highlighted when the athletes differ (age: the youngest)
+      const line = (label, title, get, low) => {
+        const vals = sel.map(get);
+        const ok = vals.filter((v) => v != null);
+        const best = low ? Math.min(...ok) : Math.max(...ok);
+        const differ = new Set(ok).size > 1;
+        return h('tr', {}, h('td', { class: 'l', title: title || null }, label), vals.map((v) => h('td', { class: differ && v === best ? 'best' : '' }, fmt(v))));
+      };
+      const tbl = h('table', { class: 'mx-table' },
+        h('thead', {}, h('tr', {}, h('th', { class: 'l' }, t('cmpSkill')), sel.map((r, i) => h('th', { style: { color: CMP_COLORS[i] } }, r.name)))),
+        h('tbody', {},
+          line('MAXID', null, (r) => r.maxid),
+          line(lab.age, null, (r) => r.age, true),
+          line(lab.forma, null, (r) => r.forma.v),
+          line(lab.emp, null, (r) => r.emp.v),
+          ...keys.map((k, i) => h('tr', {}, h('td', { class: 'l', title: sameGrp ? null : t('cmpMixed') }, labels[i]),
+            sel.map((r) => h('td', { title: i >= 6 ? r.spec[i - 6] : null }, h('span', { class: 'mxr-sk' + (r[k].v >= 15 ? ' top' : r[k].v >= 10 ? ' b' : ''), style: { background: heatBg(r[k].v) } }, r[k].v ?? '–'))))),
+          line('Σ', t('totalT'), (r) => r.total)));
+      return h('div', { class: 'mx-card mxr-cmp' }, sectionTitle(t('cmpTitle'), sameGrp ? sel[0].group : t('cmpMixed')), head,
+        h('div', { class: 'mxr-cmp-body' }, h('div', { class: 'mxr-cmp-radar' }, svg), h('div', { class: 'mx-table-wrap' }, tbl)));
     }
     render();
   }
@@ -2386,6 +2520,38 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
     rows.filter((r) => r.querySelector('textarea')).forEach((r) => r.classList.add('mx-card'));
   }
 
+  /*
+   * Skill radar (0-20 per axis). `series` is drawn in order, each one
+   * { vals, color, dash?, dots?, label? }; null entries are skipped.
+   */
+  function radarSvg(labels, series) {
+    const N = labels.length, R = 112, C = 150;
+    const pt = (i, v) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / N; const r = (Math.max(0, Math.min(20, v || 0)) / 20) * R; return [C + r * Math.cos(a), C + r * Math.sin(a)]; };
+    const poly = (arr) => arr.map((v, i) => pt(i, v).map((x) => x.toFixed(1)).join(',')).join(' ');
+    const S = (tag, attrs) => svgEl(tag, attrs);
+    const svg = S('svg', { viewBox: '-50 -6 400 312', role: 'img', 'aria-label': t('radar') });
+    [5, 10, 15, 20].forEach((lv) => svg.append(S('polygon', { points: poly(Array(N).fill(lv)), fill: 'none', stroke: 'var(--border)', 'stroke-width': lv === 20 ? 1.2 : 0.8 })));
+    labels.forEach((ax, i) => {
+      const [x, y] = pt(i, 20);
+      svg.append(S('line', { x1: C, y1: C, x2: x, y2: y, stroke: 'var(--border)', 'stroke-width': 0.8 }));
+      const [lx, ly] = pt(i, 24.3);
+      const txt = S('text', { x: lx, y: ly + 3.5, 'text-anchor': Math.abs(lx - C) < 8 ? 'middle' : lx > C ? 'start' : 'end', 'font-size': 10.5, fill: 'var(--muted)', 'font-family': 'system-ui,sans-serif' });
+      txt.textContent = ax.length > 11 ? ax.slice(0, 10) + '.' : ax;
+      const tt = S('title', {}); tt.textContent = ax; txt.append(tt);
+      svg.append(txt);
+    });
+    [10, 20].forEach((lv) => { const txt = S('text', { x: C + 4, y: C - (lv / 20) * R + 10, 'font-size': 8.5, fill: 'var(--muted)' }); txt.textContent = lv; svg.append(txt); });
+    series.filter(Boolean).forEach((s) => {
+      const pg = S('polygon', s.dash
+        ? { points: poly(s.vals), fill: 'color-mix(in srgb, ' + s.color + ' 14%, transparent)', stroke: s.color, 'stroke-width': 1.4, 'stroke-dasharray': '4 3' }
+        : { points: poly(s.vals), fill: 'color-mix(in srgb, ' + s.color + ' ' + (s.dots ? 25 : 12) + '%, transparent)', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round' });
+      if (s.label) { const tt = S('title', {}); tt.textContent = s.label; pg.append(tt); }
+      svg.append(pg);
+      if (s.dots) s.vals.forEach((v, i) => { const [x, y] = pt(i, v); const c = S('circle', { cx: x, cy: y, r: 3.2, fill: s.color }); const tt = S('title', {}); tt.textContent = `${s.label ? s.label + ' · ' : ''}${labels[i]}: ${v ?? '–'}`; c.append(tt); svg.append(c); });
+    });
+    return svg;
+  }
+
   function athletePage() {
     const mid = $('#middle_section');
     if (!mid) return;
@@ -2410,27 +2576,11 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
     const ref = rosterAvgData().get(groupName, aidOf(location.href));
     const refVals = ref && spec.length === 2 ? [...BASE.map((b) => ref[b.k]), ref.s1, ref.s2] : null;
 
-    // ---- SVG radar ----
-    const N = axes.length, R = 112, C = 150;
-    const pt = (i, v) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / N; const r = (Math.max(0, Math.min(20, v || 0)) / 20) * R; return [C + r * Math.cos(a), C + r * Math.sin(a)]; };
-    const poly = (arr) => arr.map((v, i) => pt(i, v).map((x) => x.toFixed(1)).join(',')).join(' ');
-    const ns = 'http://www.w3.org/2000/svg';
-    const S = (tag, attrs, ...kids) => { const e = document.createElementNS(ns, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); kids.forEach((k) => e.append(k)); return e; };
-    const svg = S('svg', { viewBox: '-50 -6 400 312', role: 'img', 'aria-label': t('radar') });
-    [5, 10, 15, 20].forEach((lv) => svg.append(S('polygon', { points: poly(Array(N).fill(lv)), fill: 'none', stroke: 'var(--border)', 'stroke-width': lv === 20 ? 1.2 : 0.8 })));
-    axes.forEach(({ k: ax }, i) => {
-      const [x, y] = pt(i, 20);
-      svg.append(S('line', { x1: C, y1: C, x2: x, y2: y, stroke: 'var(--border)', 'stroke-width': 0.8 }));
-      const [lx, ly] = pt(i, 24.3);
-      const txt = S('text', { x: lx, y: ly + 3.5, 'text-anchor': Math.abs(lx - C) < 8 ? 'middle' : lx > C ? 'start' : 'end', 'font-size': 10.5, fill: 'var(--muted)', 'font-family': 'system-ui,sans-serif' });
-      txt.textContent = ax.length > 11 ? ax.slice(0, 10) + '.' : ax;
-      svg.append(txt);
-    });
-    [10, 20].forEach((lv) => { const txt = S('text', { x: C + 4, y: C - (lv / 20) * R + 10, 'font-size': 8.5, fill: 'var(--muted)' }); txt.textContent = lv; svg.append(txt); });
-    if (refVals && refVals.every((x) => x != null)) svg.append(S('polygon', { points: poly(refVals), fill: 'rgba(148,163,184,.14)', stroke: '#94a3b8', 'stroke-width': 1.4, 'stroke-dasharray': '4 3' }));
     const me = axes.map((a) => a.v);
-    svg.append(S('polygon', { points: poly(me), fill: 'color-mix(in srgb, var(--accent) 25%, transparent)', stroke: 'var(--accent)', 'stroke-width': 2, 'stroke-linejoin': 'round' }));
-    me.forEach((v, i) => { const [x, y] = pt(i, v); const c = S('circle', { cx: x, cy: y, r: 3.2, fill: 'var(--accent)' }); const tt = S('title', {}); tt.textContent = `${axes[i].k}: ${v}`; c.append(tt); svg.append(c); });
+    const svg = radarSvg(axes.map((a) => a.k), [
+      refVals && refVals.every((x) => x != null) ? { vals: refVals, color: '#94a3b8', dash: true } : null,
+      { vals: me, color: 'var(--accent)', dots: true },
+    ]);
 
     const total = me.reduce((s, x) => s + (x || 0), 0);
     const specAvg = avg(spec.map((a) => a.v));
@@ -3580,6 +3730,129 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
   }
 
   /* ------------------------------------------------------------------ *
+   * Athlete development (atleta_sviluppo.php): table.results right under
+   * #middle_section, a log of skill changes, newest first. Header row 0 is
+   * the athlete (link), row 1 the column names. Each body row: 0 skill ·
+   * 1 season · 2 week · 3 old value · 4 new value · 5 arrow image. The
+   * direction comes from the two values, never from the text.
+   * ------------------------------------------------------------------ */
+  const LINE_COLORS = ['#ff7a1a', '#38bdf8', '#a78bfa', '#34d399', '#f472d0', '#fbbf24', '#f87171', '#94a3b8', '#2dd4bf', '#c084fc', '#fb923c', '#60a5fa'];
+  function athleteDevelPage() {
+    const mid = $('#middle_section');
+    const tbl = mid && $(':scope > table.results', mid);
+    if (!tbl || !tbl.tHead || tbl.tHead.rows.length < 2) return;
+    const heads = Array.from(tbl.tHead.rows[tbl.tHead.rows.length - 1].cells).map((c) => c.textContent.trim());
+    const nameA = tbl.tHead.rows[0].querySelector('a');
+    // the page lists the newest change first: reversed, the rows are in the order they happened
+    const ev = Array.from(tbl.tBodies[0]?.rows || []).map((tr) => {
+      const c = tr.cells;
+      if (c.length < 5) return null;
+      const season = toNum(c[1].textContent), week = toNum(c[2].textContent), from = toNum(c[3].textContent), to = toNum(c[4].textContent);
+      if (season == null || week == null || from == null || to == null) return null;
+      return { skill: c[0].textContent.replace(/\s+/g, ' ').trim(), season, week, key: season * 100 + week, from, to, d: to - from };
+    }).filter(Boolean).reverse();
+
+    const ui = h('div', { class: 'mxr mxd mxah' });
+    mid.insertBefore(ui, tbl);
+    const st = { orig: false, focus: -1 };
+    const applyOrig = () => mid.classList.toggle('mx-hide-orig-ah', !st.orig);
+    const origBtn = () => h('button', { class: 'mx-btn', title: t('origT'), onclick: () => { st.orig = !st.orig; applyOrig(); render(); } }, st.orig ? t('origHide') : t('origShow'));
+    if (!ev.length) { ui.append(h('div', { class: 'mx-empty-state' }, t('ahEmpty'))); return; }
+    applyOrig();
+
+    const sw = (key) => `${Math.floor(key / 100)}·${key % 100}`;
+    const swT = (key) => t('dvSW', Math.floor(key / 100), key % 100);
+    const keys = [...new Set(ev.map((e) => e.key))].sort((a, b) => a - b);
+    const lastKey = keys[keys.length - 1], lastSeason = Math.floor(lastKey / 100);
+    // per skill: its value before the first change, after every week with changes, and the counts
+    const skills = [...new Set(ev.map((e) => e.skill))].map((name) => {
+      const es = ev.filter((e) => e.skill === name);
+      const byKey = new Map();
+      es.forEach((e) => byKey.set(e.key, e.to)); // the last change of a week wins
+      return { name, es, start: es[0].from, now: es[es.length - 1].to, up: es.filter((e) => e.d > 0).length, down: es.filter((e) => e.d < 0).length,
+        last: es[es.length - 1].key, byKey };
+    }).sort((a, b) => (b.now - b.start) - (a.now - a.start) || b.up - a.up || a.name.localeCompare(b.name, LOCALE));
+    skills.forEach((s, i) => { s.color = LINE_COLORS[i % LINE_COLORS.length]; });
+
+    // step lines: point 0 is "before", then one point per week with any change
+    function chart() {
+      const n = keys.length + 1;
+      const all = skills.flatMap((s) => [s.start, ...s.byKey.values()]);
+      const lo = Math.max(0, Math.min(...all) - 1), hi = Math.min(20, Math.max(...all) + 1);
+      const W = Math.max(600, n * 46), H = 260, L = 30, R = 14, T = 10, B = 26;
+      const x = (i) => L + (n > 1 ? (i * (W - L - R)) / (n - 1) : 0);
+      const y = (v) => T + (H - T - B) * (1 - (v - lo) / Math.max(1, hi - lo));
+      const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': t('ahChart') });
+      const stepY = Math.max(1, Math.ceil((hi - lo) / 6));
+      for (let v = lo; v <= hi; v += stepY) {
+        svg.append(svgEl('line', { class: 'grid', x1: L, x2: W - R, y1: y(v), y2: y(v) }));
+        const tx = svgEl('text', { x: L - 6, y: y(v) + 3.5, 'text-anchor': 'end' }); tx.textContent = v; svg.append(tx);
+      }
+      const every = Math.max(1, Math.ceil(n / 16));
+      ['', ...keys].forEach((k, i) => {
+        if (i % every && i !== n - 1) return;
+        const tx = svgEl('text', { x: x(i), y: H - 6, 'text-anchor': 'middle', class: k === lastKey ? 'cur' : '' });
+        tx.textContent = k === '' ? t('ahBefore') : sw(k); svg.append(tx);
+      });
+      const paths = skills.map((s) => {
+        let v = s.start, d = `M${x(0).toFixed(1)},${y(v).toFixed(1)}`;
+        const dots = [];
+        keys.forEach((k, i) => {
+          if (!s.byKey.has(k)) return;
+          const nv = s.byKey.get(k);
+          d += `H${x(i + 1).toFixed(1)}V${y(nv).toFixed(1)}`;
+          const changes = s.es.filter((e) => e.key === k);
+          dots.push({ i: i + 1, v: nv, tip: `${s.name} · ${swT(k)}\n${changes.map((e) => `${e.from} → ${e.to}`).join('\n')}` });
+          v = nv;
+        });
+        d += `H${x(n - 1).toFixed(1)}`;
+        const g = svgEl('g', { class: 'ln-g', style: `--c:${s.color}` });
+        const p = svgEl('path', { d, class: 'ln' });
+        const tt = svgEl('title', {}); tt.textContent = `${s.name}: ${s.start} → ${s.now}`; p.append(tt);
+        g.append(p);
+        dots.forEach((o) => { const c = svgEl('circle', { cx: x(o.i), cy: y(o.v), r: 3, class: 'dt' }); const ct = svgEl('title', {}); ct.textContent = o.tip; c.append(ct); g.append(c); });
+        svg.append(g);
+        return g;
+      });
+      const focus = (i) => { svg.classList.toggle('focus', i >= 0); paths.forEach((p, k) => p.classList.toggle('on', k === i)); if (i >= 0) svg.append(paths[i]); };
+      const key = h('div', { class: 'mx-gr-key', title: t('ahKeyT') }, skills.map((s, i) => h('button', { class: st.focus === i ? 'on' : '', title: s.name, style: `--c:${s.color}`,
+        onmouseenter: () => focus(i), onmouseleave: () => focus(st.focus),
+        onclick: () => { st.focus = st.focus === i ? -1 : i; key.querySelectorAll('button').forEach((b, k) => b.classList.toggle('on', k === st.focus)); focus(st.focus); } },
+      h('i', {}), h('span', {}, s.name))));
+      focus(st.focus);
+      return h('div', { class: 'mx-card mx-gr' }, sectionTitle(t('ahChart'), t('ahChartS')), h('div', { class: 'mxf-days-wrap' }, svg), key);
+    }
+
+    const upDown = (list) => { const u = list.filter((e) => e.d > 0).length, d = list.filter((e) => e.d < 0).length; return h('span', {}, h('span', { class: 'mxf-d ' + (u ? 'up' : 'zero') }, '+' + u), ' ', h('span', { class: 'mxf-d ' + (d ? 'down' : 'zero') }, '−' + d)); };
+    const deltaBadge = (d) => h('span', { class: 'mx-badge pill ' + (d > 0 ? 'good' : d < 0 ? 'bad' : '') }, (d > 0 ? '+' : '') + fmt(d));
+    const skCell = (v) => h('span', { class: 'mxr-sk' + (v >= 15 ? ' top' : v >= 10 ? ' b' : ''), style: { background: heatBg(v) } }, fmt(v));
+
+    function render() {
+      const se = ev.filter((e) => e.season === lastSeason);
+      const net = skills.reduce((s, k) => s + (k.now - k.start), 0);
+      const lastEv = ev[ev.length - 1];
+      const table = h('table', { class: 'mx-table' },
+        h('thead', {}, h('tr', {}, h('th', { class: 'l' }, heads[0] || t('cmpSkill')), h('th', {}, t('ahStart')), h('th', {}, t('ahLatest')), h('th', {}, 'Δ'),
+          h('th', {}, t('dvUp')), h('th', {}, t('dvDown')), h('th', {}, t('ahLast')))),
+        h('tbody', {}, skills.map((s) => h('tr', {},
+          h('td', { class: 'l' }, h('span', { class: 'mxah-sw', style: { background: s.color } }), s.name),
+          h('td', {}, skCell(s.start)), h('td', {}, skCell(s.now)), h('td', {}, deltaBadge(s.now - s.start)),
+          h('td', {}, s.up ? h('b', { class: 'mxf-d up' }, '+' + s.up) : '–'), h('td', {}, s.down ? h('b', { class: 'mxf-d down' }, '−' + s.down) : '–'),
+          h('td', { title: swT(s.last) }, h('span', { class: s.last === lastKey ? 'mxd-cur' : '' }, sw(s.last)))))));
+      ui.replaceChildren(
+        h('div', { class: 'mx-tiles' },
+          tile(t('ahChanges'), upDown(ev), nameA ? nameA.textContent.trim() : null),
+          tile(t('dvSeason', lastSeason), upDown(se)),
+          tile(t('ahNet'), deltaBadge(net), t('dvSW', Math.floor(keys[0] / 100), keys[0] % 100) + ' →', { cls: net > 0 ? 'good' : net < 0 ? 'bad' : '' }),
+          tile(t('ahLast'), sw(lastEv.key), `${lastEv.skill}: ${lastEv.from} → ${lastEv.to}`)),
+        chart(),
+        h('div', { class: 'mx-card' }, sectionTitle(t('dvBySkill')), h('div', { class: 'mx-table-wrap' }, table)),
+        h('div', { class: 'mxr-legend' }, h('span', { class: 'sp' }), origBtn()));
+    }
+    render();
+  }
+
+  /* ------------------------------------------------------------------ *
    * Relays (staffette.php): one table per distance (#atleti1, #atleti2…).
    * A team's first row starts with 4 cells spanning its rows: team (link,
    * <font color> gender) · understanding · coordination · trains (tick/
@@ -3698,6 +3971,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
     { k: 'coaches', label: 'modCoaches', page: /\/user\/(lista_tecnici|allenamento_new)\.php$/, run: () => (/allenamento_new/.test(path) ? rememberTraining() : coachesPage()) },
     { k: 'relays', label: 'modRelays', page: /\/user\/staffette\.php$/, run: relaysPage },
     { k: 'devel', label: 'modDevel', page: /\/user\/lista_sviluppo\.php$/, run: trainingResultsPage },
+    { k: 'athDevel', label: 'modAthDevel', page: /\/user\/atleta_sviluppo\.php$/, run: athleteDevelPage },
     { k: 'glory', label: 'modGlory', page: /(momenti_gloria|albo_oro)\.php$/, run: gloryPages },
     { k: 'athlete', label: 'modAthlete', page: /atleta_one\.php$/, run: () => { try { athleteLayout(); } catch (e) { console.warn('[UI+] athlete layout', e); } athletePage(); } },
     { k: 'comp', label: 'modComp', run: () => { if (/\/manifestazioni\/|graduatorie|record|dettagli_serie/.test(path)) compHighlights(); } },
