@@ -1160,7 +1160,8 @@ input.mxr-cmp{cursor:pointer;width:15px;height:15px;margin:0;vertical-align:midd
 .mxr-cmp-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:10px;}
 .mxr-cmp-head .sp{flex:1;}
 .mxr-cmp-chip{display:inline-flex;align-items:center;gap:6px;padding:3px 4px 3px 9px;border-radius:999px;border:1px solid var(--border);font-size:12px;}
-.mxr-cmp-chip i{width:9px;height:9px;border-radius:50%;background:var(--c);}
+.mxr-cmp-chip i,i.mxr-cmp-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);flex:0 0 9px;}
+i.mxr-cmp-dot{margin-right:6px;vertical-align:0;}
 .mxr-cmp-chip a{color:var(--text)!important;text-decoration:none!important;font-weight:600;}
 .mxr-cmp-chip button{all:unset;cursor:pointer;color:var(--muted);padding:0 5px;border-radius:50%;}
 .mxr-cmp-chip button:hover{color:var(--bad);}
@@ -1937,7 +1938,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
       if (!st.cmp.length) return null;
       const sel = st.cmp.map((id) => rows.find((r) => rid(r) === id)).filter(Boolean);
       const clear = h('button', { class: 'mx-btn', onclick: () => { st.cmp = []; save(); render(); } }, t('cmpClear'));
-      const chips = sel.map((r, i) => h('span', { class: 'mxr-cmp-chip', style: { '--c': CMP_COLORS[i] } }, h('i', {}), r.href ? h('a', { href: r.href }, r.name) : r.name,
+      const chips = sel.map((r, i) => h('span', { class: 'mxr-cmp-chip', style: '--c:' + CMP_COLORS[i] }, h('i', {}), r.href ? h('a', { href: r.href }, r.name) : r.name,
         h('button', { class: 'mx-x', title: t('palClose'), onclick: () => toggleCmp(r) }, '×')));
       const head = h('div', { class: 'mxr-cmp-head' }, chips, h('span', { class: 'sp' }), clear);
       if (sel.length < 2) return h('div', { class: 'mx-card mxr-cmp' }, sectionTitle(t('cmpTitle')), head, h('div', { class: 'mxr-ov-ok' }, t('cmpPick')));
@@ -1954,7 +1955,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
         return h('tr', {}, h('td', { class: 'l', title: title || null }, label), vals.map((v) => h('td', { class: differ && v === best ? 'best' : '' }, fmt(v))));
       };
       const tbl = h('table', { class: 'mx-table' },
-        h('thead', {}, h('tr', {}, h('th', { class: 'l' }, t('cmpSkill')), sel.map((r, i) => h('th', { style: { color: CMP_COLORS[i] } }, r.name)))),
+        h('thead', {}, h('tr', {}, h('th', { class: 'l' }, t('cmpSkill')), sel.map((r, i) => h('th', {}, h('i', { class: 'mxr-cmp-dot', style: '--c:' + CMP_COLORS[i] }), r.name)))),
         h('tbody', {},
           line('MAXID', null, (r) => r.maxid),
           line(lab.age, null, (r) => r.age, true),
