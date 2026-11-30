@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Maxithlon UI+
 // @namespace    v3mpire.maxithlon.uiplus
-// @version      1.16.0
+// @version      1.17.0
 // @description  A modern interface for Maxithlon: dark/light theme, wide layout, roster dashboard with filters and heat map, athlete skill radar and a command palette (Ctrl+K). Works with any site language.
 // @description:pt  Uma interface moderna para o Maxithlon: tema escuro/claro, layout largo, painel do plantel com filtros e mapa de calor, radar de habilidades do atleta e paleta de comandos (Ctrl+K). Funciona com qualquer língua do site.
 // @description:it  Un'interfaccia moderna per Maxithlon: tema scuro/chiaro, layout ampio, pannelli per rosa, mercato e finanze, radar delle abilità e palette dei comandi (Ctrl+K). Funziona con qualsiasi lingua del sito.
@@ -158,6 +158,7 @@
       snapCmp: 'Changes since', snapT: 'Skill changes against an earlier visit to this list, saved only on this browser', snapOff: 'Off', snapLast: 'Last visit', snapW1: '1 week', snapW4: '4 weeks', snapWas: (v, d) => `${v} on ${d}`, snapColT: (d) => `Total change in the 8 skills since ${d}`, snapNew: 'new', snapNewT: 'Not in the list on that day', snapLg: (d) => `change since ${d}`, snapNone: 'Skill changes show from your next visit on another day.', fChg: 'Changed', cChg: (d) => `Changed since ${d}`, cChgS: (u, d) => `+${u} / −${d} skill points`, setSnaps: 'Roster history', setSnapsHint: (n) => `${n} days saved on this browser, to show skill changes on the Athletes list`, setSnapsClear: 'Clear',
       modKeys: 'Keyboard shortcuts (g + letter, ?)', kbTitle: 'Keyboard shortcuts', kbGeneral: 'General', kbGoTo: 'Go to', kbClose: 'Close a window', kbPending: 'then a letter…', kbHint: 'Shortcuts do nothing while you type in a field.', kbNames: { home: 'Home', athletes: 'Athletes', academy: 'Academy', coaches: 'Coaches', training: 'Training', results: 'Training results', relays: 'Relays', stadium: 'Stadium', finances: 'Finances', transactions: 'Last transactions', market: 'Market', league: 'League', youthLeague: 'Youth championship', calendar: 'Calendar', competitions: 'Competitions', messages: 'Messages' },
       modTraining: 'Training page', trDirty: 'not saved', trDirtyT: 'Changed on this page and not saved yet: use the row\'s button to save it', trSumT: 'Training plan total', trSumBad: 'The training plan does not add up to 100%', trTrains: (n) => `${n} train this week`, trNoCoachS: (n) => `${n} without a coach`, trJumpT: 'Click to go to the first one', trPers: 'Personalized plans', trPersS: 'instead of the coach\'s plan', trBad: 'Plans not at 100%', trBadS: 'check the highlighted totals', trDirtyTile: 'Not saved', trDirtyS: 'rows changed on this page', trSavedS: 'nothing pending', trPlans: 'Coaches\' plans', trPlansS: 'share of training per skill', trCoach: 'Coach', trPlan: 'Plan', trUsersT: 'Athletes on this coach\'s plan (+ with a personalized plan)',
+      modStadium: 'Stadium', stOfMax: (m) => `of ${m}`, stMaxLight: (m) => `up to ${m}`,
       cmpCol: 'Cmp', cmpColT: 'Select up to 4 athletes to compare their skills', cmpTitle: 'Comparison', cmpPick: 'Tick one more athlete in the table to compare.', cmpClear: 'Clear', cmpSkill: 'Skill', cmpMixed: 'Specialty skills differ between groups',
       modAthDevel: 'Athlete development', ahChanges: 'Changes', ahNet: 'Net change', ahLast: 'Last change', ahChart: 'Skill history', ahChartS: 'value after each week with a change', ahStart: 'Start', ahLatest: 'Latest', ahBefore: 'before', ahEmpty: 'No skill changes recorded for this athlete yet.', ahKeyT: 'Hover or click a skill to pick out its line',
     },
@@ -226,6 +227,7 @@
       snapCmp: 'Alterações desde', snapT: 'Alterações das habilidades face a uma visita anterior a esta lista, guardadas só neste navegador', snapOff: 'Não', snapLast: 'Última visita', snapW1: '1 semana', snapW4: '4 semanas', snapWas: (v, d) => `${v} a ${d}`, snapColT: (d) => `Variação total das 8 habilidades desde ${d}`, snapNew: 'novo', snapNewT: 'Não estava na lista nesse dia', snapLg: (d) => `variação desde ${d}`, snapNone: 'As alterações das habilidades aparecem a partir da próxima visita noutro dia.', fChg: 'Com alterações', cChg: (d) => `Alterações desde ${d}`, cChgS: (u, d) => `+${u} / −${d} pontos de habilidade`, setSnaps: 'Histórico do plantel', setSnapsHint: (n) => `${n} dias guardados neste navegador, para mostrar as alterações na lista de atletas`, setSnapsClear: 'Limpar',
       modKeys: 'Atalhos de teclado (g + letra, ?)', kbTitle: 'Atalhos de teclado', kbGeneral: 'Geral', kbGoTo: 'Ir para', kbClose: 'Fechar uma janela', kbPending: 'e depois uma letra…', kbHint: 'Os atalhos não fazem nada enquanto escreves num campo.', kbNames: { home: 'Início', athletes: 'Atletas', academy: 'Academia', coaches: 'Treinadores', training: 'Treino', results: 'Resultados dos treinos', relays: 'Estafetas', stadium: 'Estádio', finances: 'Economia', transactions: 'Últimas transações', market: 'Mercado', league: 'Liga', youthLeague: 'Campeonato jovem', calendar: 'Calendário', competitions: 'Competições', messages: 'Mensagens' },
       modTraining: 'Página de treino', trDirty: 'por gravar', trDirtyT: 'Alterado nesta página e ainda não gravado: usa o botão da linha para gravar', trSumT: 'Total do plano de treino', trSumBad: 'O plano de treino não soma 100%', trTrains: (n) => `${n} treinam esta semana`, trNoCoachS: (n) => `${n} sem treinador`, trJumpT: 'Clica para ir para o primeiro', trPers: 'Planos personalizados', trPersS: 'em vez do plano do treinador', trBad: 'Planos fora dos 100%', trBadS: 'vê os totais assinalados', trDirtyTile: 'Por gravar', trDirtyS: 'linhas alteradas nesta página', trSavedS: 'nada pendente', trPlans: 'Planos dos treinadores', trPlansS: 'parte do treino por habilidade', trCoach: 'Treinador', trPlan: 'Plano', trUsersT: 'Atletas com o plano deste treinador (+ com plano personalizado)',
+      modStadium: 'Estádio', stOfMax: (m) => `de ${m}`, stMaxLight: (m) => `até ${m}`,
       cmpCol: 'Comp.', cmpColT: 'Escolhe até 4 atletas para comparar as habilidades', cmpTitle: 'Comparação', cmpPick: 'Marca mais um atleta na tabela para comparar.', cmpClear: 'Limpar', cmpSkill: 'Habilidade', cmpMixed: 'As habilidades da especialidade variam entre grupos',
       modAthDevel: 'Evolução do atleta', ahChanges: 'Alterações', ahNet: 'Saldo', ahLast: 'Última alteração', ahChart: 'Histórico das habilidades', ahChartS: 'valor no fim de cada semana com alterações', ahStart: 'Início', ahLatest: 'Mais recente', ahBefore: 'antes', ahEmpty: 'Ainda não há alterações de habilidades registadas para este atleta.', ahKeyT: 'Passa o rato ou clica numa habilidade para destacar a linha',
     },
@@ -294,6 +296,7 @@
       snapCmp: 'Variazioni dal', snapT: 'Variazioni delle abilità rispetto a una visita precedente a questa lista, salvate solo in questo browser', snapOff: 'No', snapLast: 'Ultima visita', snapW1: '1 settimana', snapW4: '4 settimane', snapWas: (v, d) => `${v} il ${d}`, snapColT: (d) => `Variazione totale delle 8 abilità dal ${d}`, snapNew: 'nuovo', snapNewT: 'Non era nella lista quel giorno', snapLg: (d) => `variazione dal ${d}`, snapNone: 'Le variazioni delle abilità compaiono dalla prossima visita in un altro giorno.', fChg: 'Con variazioni', cChg: (d) => `Variazioni dal ${d}`, cChgS: (u, d) => `+${u} / −${d} punti abilità`, setSnaps: 'Storico della rosa', setSnapsHint: (n) => `${n} giorni salvati in questo browser, per mostrare le variazioni nella lista atleti`, setSnapsClear: 'Cancella',
       modKeys: 'Scorciatoie da tastiera (g + lettera, ?)', kbTitle: 'Scorciatoie da tastiera', kbGeneral: 'Generali', kbGoTo: 'Vai a', kbClose: 'Chiudi una finestra', kbPending: 'poi una lettera…', kbHint: 'Le scorciatoie non fanno nulla mentre scrivi in un campo.', kbNames: { home: 'Home', athletes: 'Atleti', academy: 'Giovanili', coaches: 'Allenatori', training: 'Allenamento', results: 'Risultati allenamento', relays: 'Staffette', stadium: 'Stadio', finances: 'Finanze', transactions: 'Ultime transazioni', market: 'Mercato', league: 'Campionato', youthLeague: 'Campionato giovanile', calendar: 'Calendario', competitions: 'Gare', messages: 'Messaggi' },
       modTraining: 'Pagina allenamento', trDirty: 'da salvare', trDirtyT: 'Modificato in questa pagina e non ancora salvato: usa il pulsante della riga per salvarlo', trSumT: 'Totale del piano di allenamento', trSumBad: 'Il piano di allenamento non somma al 100%', trTrains: (n) => `${n} si allenano questa settimana`, trNoCoachS: (n) => `${n} senza allenatore`, trJumpT: 'Clicca per andare al primo', trPers: 'Piani personalizzati', trPersS: 'invece del piano dell\'allenatore', trBad: 'Piani non al 100%', trBadS: 'controlla i totali evidenziati', trDirtyTile: 'Da salvare', trDirtyS: 'righe modificate in questa pagina', trSavedS: 'niente in sospeso', trPlans: 'Piani degli allenatori', trPlansS: 'quota di allenamento per abilità', trCoach: 'Allenatore', trPlan: 'Piano', trUsersT: 'Atleti con il piano di questo allenatore (+ con piano personalizzato)',
+      modStadium: 'Stadio', stOfMax: (m) => `su ${m}`, stMaxLight: (m) => `fino a ${m}`,
       cmpCol: 'Conf.', cmpColT: 'Seleziona fino a 4 atleti per confrontarne le abilità', cmpTitle: 'Confronto', cmpPick: 'Seleziona un altro atleta nella tabella per confrontare.', cmpClear: 'Pulisci', cmpSkill: 'Abilità', cmpMixed: 'Le abilità di specialità cambiano tra i gruppi',
       modAthDevel: 'Sviluppo atleta', ahChanges: 'Variazioni', ahNet: 'Saldo', ahLast: 'Ultima variazione', ahChart: 'Storico abilità', ahChartS: 'valore a fine settimana con variazioni', ahStart: 'Inizio', ahLatest: 'Più recente', ahBefore: 'prima', ahEmpty: 'Nessuna variazione di abilità registrata per questo atleta.', ahKeyT: "Passa o clicca su un'abilità per evidenziarne la linea",
     },
@@ -362,6 +365,7 @@
       snapCmp: 'Cambios desde', snapT: 'Cambios de las habilidades respecto a una visita anterior a esta lista, guardados solo en este navegador', snapOff: 'No', snapLast: 'Última visita', snapW1: '1 semana', snapW4: '4 semanas', snapWas: (v, d) => `${v} el ${d}`, snapColT: (d) => `Cambio total de las 8 habilidades desde el ${d}`, snapNew: 'nuevo', snapNewT: 'No estaba en la lista ese día', snapLg: (d) => `cambio desde el ${d}`, snapNone: 'Los cambios de las habilidades aparecen desde tu próxima visita otro día.', fChg: 'Con cambios', cChg: (d) => `Cambios desde el ${d}`, cChgS: (u, d) => `+${u} / −${d} puntos de habilidad`, setSnaps: 'Historial de la plantilla', setSnapsHint: (n) => `${n} días guardados en este navegador, para mostrar los cambios en la lista de atletas`, setSnapsClear: 'Borrar',
       modKeys: 'Atajos de teclado (g + letra, ?)', kbTitle: 'Atajos de teclado', kbGeneral: 'General', kbGoTo: 'Ir a', kbClose: 'Cerrar una ventana', kbPending: 'y luego una letra…', kbHint: 'Los atajos no hacen nada mientras escribes en un campo.', kbNames: { home: 'Inicio', athletes: 'Atletas', academy: 'Cantera', coaches: 'Entrenadores', training: 'Entrenamiento', results: 'Resultados del entrenamiento', relays: 'Relevos', stadium: 'Estadio', finances: 'Finanzas', transactions: 'Últimas transacciones', market: 'Mercado', league: 'Liga', youthLeague: 'Campeonato juvenil', calendar: 'Calendario', competitions: 'Competiciones', messages: 'Mensajes' },
       modTraining: 'Página de entrenamiento', trDirty: 'sin guardar', trDirtyT: 'Cambiado en esta página y aún sin guardar: usa el botón de la fila para guardarlo', trSumT: 'Total del plan de entrenamiento', trSumBad: 'El plan de entrenamiento no suma 100%', trTrains: (n) => `${n} entrenan esta semana`, trNoCoachS: (n) => `${n} sin entrenador`, trJumpT: 'Haz clic para ir al primero', trPers: 'Planes personalizados', trPersS: 'en lugar del plan del entrenador', trBad: 'Planes fuera del 100%', trBadS: 'revisa los totales marcados', trDirtyTile: 'Sin guardar', trDirtyS: 'filas cambiadas en esta página', trSavedS: 'nada pendiente', trPlans: 'Planes de los entrenadores', trPlansS: 'parte del entrenamiento por habilidad', trCoach: 'Entrenador', trPlan: 'Plan', trUsersT: 'Atletas con el plan de este entrenador (+ con plan personalizado)',
+      modStadium: 'Estadio', stOfMax: (m) => `de ${m}`, stMaxLight: (m) => `hasta ${m}`,
       cmpCol: 'Comp.', cmpColT: 'Elige hasta 4 atletas para comparar sus habilidades', cmpTitle: 'Comparación', cmpPick: 'Marca otro atleta en la tabla para comparar.', cmpClear: 'Limpiar', cmpSkill: 'Habilidad', cmpMixed: 'Las habilidades de especialidad cambian entre grupos',
       modAthDevel: 'Evolución del atleta', ahChanges: 'Cambios', ahNet: 'Saldo', ahLast: 'Último cambio', ahChart: 'Historial de habilidades', ahChartS: 'valor al final de cada semana con cambios', ahStart: 'Inicio', ahLatest: 'Más reciente', ahBefore: 'antes', ahEmpty: 'Aún no hay cambios de habilidades para este atleta.', ahKeyT: 'Pasa el ratón o haz clic en una habilidad para resaltar su línea',
     },
@@ -430,6 +434,7 @@
       snapCmp: 'Évolution depuis', snapT: "Évolution des compétences par rapport à une visite précédente de cette liste, enregistrée uniquement dans ce navigateur", snapOff: 'Non', snapLast: 'Dernière visite', snapW1: '1 semaine', snapW4: '4 semaines', snapWas: (v, d) => `${v} le ${d}`, snapColT: (d) => `Évolution totale des 8 compétences depuis le ${d}`, snapNew: 'nouveau', snapNewT: "N'était pas dans la liste ce jour-là", snapLg: (d) => `évolution depuis le ${d}`, snapNone: "L'évolution des compétences s'affiche à partir de votre prochaine visite un autre jour.", fChg: 'Avec évolution', cChg: (d) => `Évolution depuis le ${d}`, cChgS: (u, d) => `+${u} / −${d} points de compétence`, setSnaps: "Historique de l'effectif", setSnapsHint: (n) => `${n} jours enregistrés dans ce navigateur, pour montrer l'évolution dans la liste des athlètes`, setSnapsClear: 'Effacer',
       modKeys: 'Raccourcis clavier (g + lettre, ?)', kbTitle: 'Raccourcis clavier', kbGeneral: 'Général', kbGoTo: 'Aller à', kbClose: 'Fermer une fenêtre', kbPending: 'puis une lettre…', kbHint: 'Les raccourcis ne font rien pendant la saisie dans un champ.', kbNames: { home: 'Accueil', athletes: 'Athlètes', academy: 'Centre de formation', coaches: 'Entraîneurs', training: 'Entraînement', results: "Résultats de l'entraînement", relays: 'Relais', stadium: 'Stade', finances: 'Finances', transactions: 'Dernières transactions', market: 'Marché', league: 'Championnat', youthLeague: 'Championnat jeunes', calendar: 'Calendrier', competitions: 'Compétitions', messages: 'Messages' },
       modTraining: "Page d'entraînement", trDirty: 'non enregistré', trDirtyT: "Modifié sur cette page et pas encore enregistré : utilisez le bouton de la ligne pour l'enregistrer", trSumT: "Total du plan d'entraînement", trSumBad: "Le plan d'entraînement ne fait pas 100 %", trTrains: (n) => `${n} s'entraînent cette semaine`, trNoCoachS: (n) => `${n} sans entraîneur`, trJumpT: 'Cliquer pour aller au premier', trPers: 'Plans personnalisés', trPersS: "au lieu du plan de l'entraîneur", trBad: 'Plans hors 100 %', trBadS: 'vérifier les totaux signalés', trDirtyTile: 'Non enregistré', trDirtyS: 'lignes modifiées sur cette page', trSavedS: 'rien en attente', trPlans: 'Plans des entraîneurs', trPlansS: "part de l'entraînement par compétence", trCoach: 'Entraîneur', trPlan: 'Plan', trUsersT: "Athlètes suivant le plan de cet entraîneur (+ avec un plan personnalisé)",
+      modStadium: 'Stade', stOfMax: (m) => `sur ${m}`, stMaxLight: (m) => `jusqu'à ${m}`,
       cmpCol: 'Comp.', cmpColT: "Choisir jusqu'à 4 athlètes pour comparer leurs compétences", cmpTitle: 'Comparaison', cmpPick: 'Cochez un autre athlète dans le tableau pour comparer.', cmpClear: 'Effacer', cmpSkill: 'Compétence', cmpMixed: 'Les compétences de spécialité diffèrent selon le groupe',
       modAthDevel: "Évolution de l'athlète", ahChanges: 'Changements', ahNet: 'Solde', ahLast: 'Dernier changement', ahChart: 'Historique des compétences', ahChartS: 'valeur en fin de semaine avec changements', ahStart: 'Début', ahLatest: 'Plus récent', ahBefore: 'avant', ahEmpty: 'Aucun changement de compétence enregistré pour cet athlète.', ahKeyT: 'Survolez ou cliquez une compétence pour mettre sa ligne en avant',
     },
@@ -498,6 +503,7 @@
       snapCmp: 'Änderungen seit', snapT: 'Änderungen der Fähigkeiten gegenüber einem früheren Besuch dieser Liste, nur in diesem Browser gespeichert', snapOff: 'Aus', snapLast: 'Letzter Besuch', snapW1: '1 Woche', snapW4: '4 Wochen', snapWas: (v, d) => `${v} am ${d}`, snapColT: (d) => `Gesamtänderung der 8 Fähigkeiten seit ${d}`, snapNew: 'neu', snapNewT: 'An diesem Tag nicht in der Liste', snapLg: (d) => `Änderung seit ${d}`, snapNone: 'Änderungen der Fähigkeiten erscheinen ab deinem nächsten Besuch an einem anderen Tag.', fChg: 'Geändert', cChg: (d) => `Geändert seit ${d}`, cChgS: (u, d) => `+${u} / −${d} Fähigkeitspunkte`, setSnaps: 'Kaderverlauf', setSnapsHint: (n) => `${n} Tage in diesem Browser gespeichert, um Änderungen in der Athletenliste zu zeigen`, setSnapsClear: 'Löschen',
       modKeys: 'Tastenkürzel (g + Buchstabe, ?)', kbTitle: 'Tastenkürzel', kbGeneral: 'Allgemein', kbGoTo: 'Gehe zu', kbClose: 'Fenster schließen', kbPending: 'dann ein Buchstabe…', kbHint: 'Tastenkürzel wirken nicht, während du in einem Feld schreibst.', kbNames: { home: 'Start', athletes: 'Athleten', academy: 'Nachwuchs', coaches: 'Trainer', training: 'Training', results: 'Trainingsergebnisse', relays: 'Staffeln', stadium: 'Stadion', finances: 'Finanzen', transactions: 'Letzte Transaktionen', market: 'Markt', league: 'Liga', youthLeague: 'Jugendmeisterschaft', calendar: 'Kalender', competitions: 'Wettkämpfe', messages: 'Nachrichten' },
       modTraining: 'Trainingsseite', trDirty: 'nicht gespeichert', trDirtyT: 'Auf dieser Seite geändert und noch nicht gespeichert: mit dem Button der Zeile speichern', trSumT: 'Summe des Trainingsplans', trSumBad: 'Der Trainingsplan ergibt nicht 100 %', trTrains: (n) => `${n} trainieren diese Woche`, trNoCoachS: (n) => `${n} ohne Trainer`, trJumpT: 'Klicken, um zum ersten zu springen', trPers: 'Eigene Pläne', trPersS: 'statt des Trainerplans', trBad: 'Pläne nicht bei 100 %', trBadS: 'markierte Summen prüfen', trDirtyTile: 'Nicht gespeichert', trDirtyS: 'auf dieser Seite geänderte Zeilen', trSavedS: 'nichts offen', trPlans: 'Pläne der Trainer', trPlansS: 'Anteil des Trainings je Fähigkeit', trCoach: 'Trainer', trPlan: 'Plan', trUsersT: 'Athleten mit dem Plan dieses Trainers (+ mit eigenem Plan)',
+      modStadium: 'Stadion', stOfMax: (m) => `von ${m}`, stMaxLight: (m) => `bis ${m}`,
       cmpCol: 'Vgl.', cmpColT: 'Bis zu 4 Athleten auswählen, um ihre Fähigkeiten zu vergleichen', cmpTitle: 'Vergleich', cmpPick: 'Noch einen Athleten in der Tabelle ankreuzen, um zu vergleichen.', cmpClear: 'Leeren', cmpSkill: 'Fähigkeit', cmpMixed: 'Die Spezialfähigkeiten unterscheiden sich je nach Gruppe',
       modAthDevel: 'Athletenentwicklung', ahChanges: 'Änderungen', ahNet: 'Saldo', ahLast: 'Letzte Änderung', ahChart: 'Fähigkeitsverlauf', ahChartS: 'Wert am Ende jeder Woche mit Änderung', ahStart: 'Anfang', ahLatest: 'Neueste', ahBefore: 'vorher', ahEmpty: 'Für diesen Athleten sind noch keine Änderungen erfasst.', ahKeyT: 'Fähigkeit überfahren oder anklicken, um ihre Linie hervorzuheben',
     },
@@ -820,6 +826,28 @@ html.mx .page_details:not(.mx-train) .mx-tr-meta{display:none;}
 .mx-tr-stack i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:10.5px;font-weight:700;color:#fff;overflow:hidden;white-space:nowrap;text-shadow:0 1px 1px rgba(0,0,0,.35);}
 .mx-tr-parts{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:5px;font-size:11.5px;color:var(--muted);}
 .mx-tr-parts i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;}
+.mx-st{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:14px;align-items:start;margin-bottom:14px;}
+.mx-st.off{display:block;}
+.mx-st.off .mx-st-tiles{display:none;}
+.mx-st .stadium_area{margin:0!important;}
+.mx-st .stadium_area img{width:100%;height:auto;border-radius:var(--radius);display:block;}
+.mx-st-tiles{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin:0;}
+.mx-st-tiles .bar i{display:block;height:100%;background:var(--accent);border-radius:9px;}
+.mx-st-tiles .bar i.good{background:var(--good);} .mx-st-tiles .bar i.warn{background:var(--warn);} .mx-st-tiles .bar i.bad{background:var(--bad);}
+.mx-st-tiles .v small{font-size:13px;font-weight:600;color:var(--muted);}
+.mx-st-tiles .mx-st-txt{font-size:16px;}
+.mx-st-rank{grid-column:1/-1;}
+.mx-st-rk{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px;}
+.mx-st-rk div{display:flex;flex-direction:column;}
+.mx-st-rk b{font-size:20px;letter-spacing:-.02em;}
+.mx-st-rk span{color:var(--muted);font-size:11.5px;}
+.mx-st-sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-left:8px;vertical-align:middle;box-shadow:0 0 0 1px var(--border);}
+.mx-st-tools{justify-content:flex-end;margin:-6px 0 8px;}
+html.mx .page_details tr.mx-st-hide{display:none;}
+.mx-st-rng{margin-left:8px;color:var(--muted);font-size:11.5px;white-space:nowrap;}
+.mx-st-to{margin-left:8px;font-weight:700;font-size:12px;white-space:nowrap;}
+.mx-st-to.up{color:var(--good);} .mx-st-to.dn{color:var(--bad);}
+@media (max-width:900px){.mx-st{grid-template-columns:1fr;}}
 .mxr-dw{display:inline-flex;align-items:center;white-space:nowrap;}
 .mxr-chg{display:inline-flex;align-items:center;gap:6px;}
 .mxr-chg .l{color:var(--muted);font-size:12px;}
@@ -3791,6 +3819,101 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
     refresh();
   }
 
+  /*
+   * Stadium (imp_dettagli.php): the facilities as tiles next to the stadium picture.
+   * table.man_details is read by position from the ranking row (the one with four bold
+   * numbers): then lanes, press room, changing rooms, capacity, gym, light, cover and
+   * efficiency. On our own stadium the works form gives each facility's limit (current
+   * value + the field's "max"); the limits are kept so other clubs' stadiums get the
+   * same bars. The name field, the efficiency button and the works form are untouched;
+   * the works form only gets each field's range and the value it would lead to.
+   */
+  const TRACK_COLORS = ['#d9483b', '#2f7fd8', '#e6b422', '#2e9e5b', '#8a939c'];
+  function stadiumPage() {
+    const host = $('.page_details');
+    const md = host && $(':scope > table.man_details', host);
+    if (!md) return;
+    const rows = Array.from(md.rows);
+    const ri = rows.findIndex((r) => r.cells[1] && r.cells[1].querySelectorAll('b').length >= 4);
+    if (ri < 0 || rows.length < ri + 9) return;
+    const R = (k) => rows[ri + k];
+    const cell = (k) => R(k).cells[1];
+    const label = (k) => (R(k).cells[0]?.textContent || '').replace(/:\s*$/, '').trim();
+    const bold = (k) => cell(k).querySelector('b');
+    const num = (k) => toNum((bold(k) || cell(k)).textContent);
+    const unitOf = (k) => ((bold(k)?.textContent || '').replace(/^[\d\s.,]+/, '').replace(/\(.*\)/, '').trim()).replace(/^m2$/, 'm²');
+    const extra = (k) => Array.from(cell(k).childNodes).filter((n) => n !== bold(k)).map((n) => n.textContent).join(' ').replace(/[()]/g, '').replace(/\s+/g, ' ').trim();
+
+    // our stadium: limits from the works form, saved for the other stadiums
+    const form = $('input[name="new_corsie"]', host)?.form || null;
+    const KEYS = ['new_corsie', 'new_stampa', 'new_spogliatoi', 'new_capienza', 'new_attrezzi'];
+    let limits = LS.get('stadiumMax', {});
+    if (form) {
+      KEYS.forEach((name, i) => { const mx = toNum(form.elements[name]?.getAttribute('max')); const cur = num(1 + i); if (mx != null && cur != null) limits[name] = cur + mx; });
+      LS.set('stadiumMax', limits);
+    }
+    const lightSel = form && form.elements.new_light;
+    const color = form ? toNum(Array.from(form.querySelectorAll('input[name="new_corsie_colore"]')).find((x) => x.checked)?.value) : null;
+
+    const bar = (v, max, cls) => (v == null || !max ? null : h('div', { class: 'bar' }, h('i', { class: cls || '', style: { width: Math.max(2, Math.min(100, (v / max) * 100)).toFixed(1) + '%' } })));
+    const ofMax = (v, max, unit) => (max ? t('stOfMax', fmt(max) + (unit ? ' ' + unit : '')) : null);
+    const facility = (k, key) => {
+      const v = num(k), unit = unitOf(k), max = limits[key];
+      return tile(label(k), h('span', {}, fmt(v), unit ? h('small', {}, ' ' + unit) : null), [extra(k), ofMax(v, max, unit)].filter(Boolean).join(' · ') || null, { extra: bar(v, max) });
+    };
+    // lanes: "4 (Red)"; the color comes from the bold text, the swatch from the works form
+    const laneName = ((bold(1)?.textContent || '').match(/\(([^)]+)\)/) || [])[1] || '';
+    const lanes = tile(label(1), h('span', {}, fmt(num(1)), color != null ? h('i', { class: 'mx-st-sw', style: { background: TRACK_COLORS[color] || 'var(--muted)' }, title: laneName }) : null),
+      [laneName, ofMax(num(1), limits.new_corsie)].filter(Boolean).join(' · '), { extra: bar(num(1), limits.new_corsie) });
+    // light: its place among the form's options when there is a form
+    let lightExtra = null;
+    if (lightSel && lightSel.options.length > 1) {
+      const idx = Array.from(lightSel.options).findIndex((o) => o.selected);
+      lightExtra = bar(idx + 1, lightSel.options.length);
+    }
+    const light = tile(label(6), h('span', {}, (bold(6)?.textContent || '').trim()), lightSel ? t('stMaxLight', lightSel.options[lightSel.options.length - 1].textContent.trim()) : null, { extra: lightExtra });
+    const cover = tile(label(7), h('span', { class: 'mx-st-txt' }, (bold(7)?.textContent || cell(7).textContent).trim()));
+    const eff = num(8);
+    const effTile = tile(label(8), fmt(eff) + '%', null, { cls: eff >= 95 ? 'good' : eff >= 85 ? 'warn' : 'bad', extra: bar(eff, 100, eff >= 95 ? 'good' : eff >= 85 ? 'warn' : 'bad') });
+    // ranking: the four bold numbers and the level after each one
+    const rk = Array.from(cell(0).querySelectorAll('b')).map((b) => ({ v: b.textContent.trim(), l: ((b.nextSibling?.textContent || '').match(/\(([^)]+)\)/) || [])[1] || '' }));
+    const rank = h('div', { class: 'mx-tile mx-st-rank' }, h('div', { class: 'k' }, label(0)),
+      h('div', { class: 'mx-st-rk' }, rk.map((x) => h('div', {}, h('b', {}, x.v), h('span', {}, x.l)))));
+
+    const tiles = h('div', { class: 'mx-tiles mx-st-tiles' }, rank, lanes, facility(2, 'new_stampa'), facility(3, 'new_spogliatoi'), facility(4, 'new_capienza'), facility(5, 'new_attrezzi'), light, cover, effTile);
+    const pic = $(':scope > .stadium_area', host);
+    const hero = h('div', { class: 'mxr mx-st' }, tiles);
+    const mark = document.createComment('mx-stadium');
+    if (pic) { pic.before(mark); hero.prepend(pic); }
+    md.before(hero);
+    // the rows now shown as tiles are hidden; the others (owner, name, place, efficiency button) stay
+    const shown = rows.slice(ri, ri + 9);
+    let orig = false;
+    const apply = () => {
+      shown.forEach((r) => r.classList.toggle('mx-st-hide', !orig));
+      hero.classList.toggle('off', orig);
+      if (pic) { if (orig) mark.after(pic); else hero.prepend(pic); }
+      toggle.textContent = orig ? t('origHide') : t('origShow');
+    };
+    const toggle = h('button', { class: 'mx-btn mx-st-orig', title: t('origT'), onclick: () => { orig = !orig; apply(); } });
+    md.before(h('div', { class: 'mxr mxr-tools mx-st-tools' }, toggle));
+    apply();
+
+    // works form: each number field's range and the value it would lead to
+    if (form) {
+      KEYS.forEach((name, i) => {
+        const inp = form.elements[name];
+        if (!inp || inp.parentNode.querySelector('.mx-st-to')) return;
+        const cur = num(1 + i), unit = i === 0 ? '' : unitOf(1 + i);
+        const to = h('span', { class: 'mx-st-to' });
+        const upd = () => { const d = toNum(inp.value) || 0; to.textContent = d ? `→ ${fmt(cur + d)}${unit ? ' ' + unit : ''}` : ''; to.className = 'mx-st-to' + (d > 0 ? ' up' : d < 0 ? ' dn' : ''); };
+        inp.after(h('span', { class: 'mx-st-rng' }, `${fmt(toNum(inp.min))} … +${fmt(toNum(inp.max))}`), to);
+        inp.addEventListener('input', upd);
+        upd();
+      });
+    }
+  }
+
   function coachesPage() {
     const host = $('.page_details');
     const tbls = host ? $$(':scope > table.tablesorter', host) : [];
@@ -4327,6 +4450,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
     { k: 'calendar', label: 'modCalendar', page: /calendario(_serie)?\.php$/, run: calendarPage },
     { k: 'coaches', label: 'modCoaches', page: /\/user\/(lista_tecnici|allenamento_new)\.php$/, run: () => (/allenamento_new/.test(path) ? rememberTraining() : coachesPage()) },
     { k: 'training', label: 'modTraining', page: /\/user\/allenamento_new\.php$/, run: trainingPage },
+    { k: 'stadium', label: 'modStadium', page: /\/user\/imp_dettagli\.php$/, run: stadiumPage },
     { k: 'relays', label: 'modRelays', page: /\/user\/staffette\.php$/, run: relaysPage },
     { k: 'devel', label: 'modDevel', page: /\/user\/lista_sviluppo\.php$/, run: trainingResultsPage },
     { k: 'athDevel', label: 'modAthDevel', page: /\/user\/atleta_sviluppo\.php$/, run: athleteDevelPage },
