@@ -2,6 +2,12 @@
 
 All notable changes to Maxithlon UI+. Versions follow [semver](https://semver.org/): fixes bump the patch number, new features bump the minor number.
 
+## [1.17.0] — 2026-11-30
+
+### Added
+- Stadium page: the facilities as tiles next to the stadium picture: the four rankings, lanes (with the track color), press room, changing rooms (with the number of events), capacity, gym, light, cover and efficiency (green from 95%, amber from 85%). Each size has a bar against the largest the works form allows; those limits are kept, so other clubs' stadiums show the same bars. "Show original" brings back the site's table.
+- Stadium works form: each number field shows its range and the size the change would lead to (for example "→ 25 m²"). The form itself is unchanged and is only sent by its own button.
+
 ## [1.16.0] — 2026-11-30
 
 ### Added

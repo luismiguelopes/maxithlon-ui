@@ -2,7 +2,7 @@
 
 Planned work for Maxithlon UI+. Items are grouped by milestone, roughly in priority order. The scope rule never changes: UI+ only changes **presentation**. It does not submit forms, automate actions or work around game rules.
 
-Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**, **market search results**, **finances**, **last transactions**, **home**, **league table**, **league charts**, **calendars** and **competition search** **coaches**, **training results**, **academy athletes**, **relays**, **athlete development** and **training**. Every other page gets the theme, colors, icons, collapsible intro, footer and right column styles so far.
+Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**, **market search results**, **finances**, **last transactions**, **home**, **league table**, **league charts**, **calendars** and **competition search** **coaches**, **training results**, **academy athletes**, **relays**, **athlete development**, **training** and **stadium**. Every other page gets the theme, colors, icons, collapsible intro, footer and right column styles so far.
 
 ## Done
 
@@ -21,6 +21,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 - **1.14:** roster history: skill changes since an earlier visit on the Athletes list.
 - **1.15:** keyboard shortcuts (`g` + letter, `?` for the list).
 - **1.16:** training page with a summary, the coaches' plans, plan totals and unsaved rows.
+- **1.17:** stadium facilities as tiles.
 
 ## 1.7 — Robustness and languages (left over)
 
@@ -51,7 +52,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 - [x] **Training page** (`allenamento_new.php`): the per-athlete coach and training plan form, restyled without changing what it sends (1.16).
 - [x] **Relays** as team cards (1.12).
 - [x] **Staff**: the site redesigned this page itself; UI+ only fixes its width, top bar and title (1.12).
-- [ ] **Stadium**: facilities as tiles (it already gets the generic table style).
+- [x] **Stadium**: facilities as tiles (1.17).
 - [x] **Youth academy** athletes list with the roster panel (1.12); the youth championship has the league dashboard since 1.9.
 - [x] **Training results** (`lista_sviluppo.php`) as a dashboard (1.12).
 - [ ] **Weekly tests** (`lista_test_atleti.php`): already readable with the generic style and the site's sparklines; revisit if needed.
