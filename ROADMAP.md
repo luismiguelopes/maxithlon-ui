@@ -70,7 +70,40 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 - [x] Market: athlete transfer history and bid history pages checked in 1.17.1: the athlete subpages share the modern header with chevrons; the bid history (one of the site's newer pages) gets themed buttons.
 - [x] Publish on [Greasy Fork](https://greasyfork.org/scripts/606889-maxithlon-ui).
 - [ ] Publish on OpenUserJS.
-- [ ] Optional data from other game pages via `fetch` (e.g. market data on the roster page). Needs a careful review against the game rules before starting.
+- [ ] Optional data from the game beyond the open page: see "Next: to analyse" below (the official Maxi-XML API, not page scraping).
+
+## Next: to analyse
+
+Notes from a first look (2026-11-30), to be discussed in detail before any work starts.
+
+### Pages that still only get the generic style
+
+- [ ] **Main team list** (`lista_atleti_main.php`): the same 8 tables as the Athletes list (18 columns), without the roster panel yet. Probably just a matter of enabling the roster module on this page, with its own saved filters.
+- [ ] **Training camps** (`atleti_retiro.php`): one table per group with coach, age, form, MAXID and training cost. Idea: cards per group, total cost, filters.
+- [ ] **Sponsors / contracts** (`contratti.php`): fans and income per athlete. Idea: totals, sort by income, highlight the best and worst contracts.
+- [ ] **Team ranking** (`athletes_ranking_team.php`): our athletes in the rankings by group, with season/category filters. Idea: highlight top positions, best athlete per event.
+- [ ] **Weekly tests** (`lista_test_atleti.php`): 12 tables (one per group, events as columns, average and a sparkline). Idea: per-athlete trend against the group average.
+- [ ] Still to survey: club page, general rankings, competition results, "Create a meeting", records, search, bookmarks, notepad, Maxitrainer.
+- Note: the main team's "Details", "Entries", "Results" and "Invitations" tabs (`lista_atleti_altro.php`, `lista_prossime_atleti.php`, `lista_gare_atleti.php`, `lista_inviti_atleti.php`) returned an empty document when opened directly; check them by clicking through the tabs.
+
+### Game rules on scripts
+
+The rules in the game manual (`/guida.php`, section 1.1) forbid managing other teams, sharing logins, help between players, insults, spam, politics/religion, exploiting bugs, stealing or sabotaging site content, getting information not obtained from the site, and fraud. They say nothing about userscripts, extensions or automated requests; situations not covered are left to the Staff's judgement. UI+ as it is (presentation only, nothing sent) is not affected.
+
+### Official Maxi-XML API
+
+The game has an official XML API, with its own federation ("Maxi-XML Developer", official, run by the game staff) and a "Documentation" thread.
+
+- Base address `https://www.maxithlon.com/maxi-xml/`, after `login.php` with the username and a **security code** (set in Settings → Change password; it is not the account password). Errors come back in an `<error>` tag.
+- Files: `world`, `calendar`, `team`, `athlete`, `athletes`, `coach`, `coaches`, `weeklytest`, `competition`, `event`, `league`, `performance`, `spread`, `market`, `rss`, `settings`, `trades`, `arena`, `relay`, `relays`, `relayperformance`, `relayweeklytest`, `youthleague` (`.php`).
+- The documentation mentions no request limits or terms of use; the federation also has a bugs thread and a recent changes thread (Nov 2026) worth reading first.
+
+Questions to settle before using it:
+- [ ] Read the "Documentation", "XMLs bugs" and "MAXI-XML changes available" threads in full; ask the staff whether a public userscript may call the API.
+- [ ] Security code: entered by each user in the UI+ settings and kept in their browser only; never sent anywhere but the game.
+- [ ] Server load: requests only when the user asks for something, one at a time, cached (e.g. a day per file).
+- [ ] Update the project rule ("presentation only, no requests") to allow the Maxi-XML API under those conditions.
+- Ideas it would enable: weekly tests of the whole roster in one view with their trend; transfer history next to market results; athlete details without opening each page.
 
 ## Contributing
 
