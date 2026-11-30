@@ -2,6 +2,14 @@
 
 All notable changes to Maxithlon UI+. Versions follow [semver](https://semver.org/): fixes bump the patch number, new features bump the minor number.
 
+## [1.14.0] — 2026-11-30
+
+### Added
+- Athletes list: changes since an earlier visit. Each visit to the Athletes list (or the academy list) saves your athletes' skills, MAXID, form and commitment in this browser only: one snapshot per day for the last 8 days, then one per week for up to 10 weeks. Choose "last visit", "1 week" or "4 weeks" to see each changed value with its rise or drop next to it (hover for the old value), a Δ column with the net change over the 8 skills (sortable, "new" for athletes who were not there), a tile with how many athletes changed and the skill points gained and lost, and a "Changed" filter. Another club's list is never saved. The history can be cleared in the settings.
+
+### Fixed
+- Athletes list: a stray "null" no longer shows above the table when no athletes are ticked for comparison.
+
 ## [1.13.0] — 2026-11-28
 
 ### Added

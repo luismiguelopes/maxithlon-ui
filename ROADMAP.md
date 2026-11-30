@@ -18,6 +18,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 - **1.11:** coaches as cards per group, with their load, skills against the group average, coverage and their athletes.
 - **1.12:** training results dashboard; academy athletes with the roster panel; relays as team cards; the site's newer pages (staff) at full width.
 - **1.13:** athlete development as a skill history chart; athlete comparison (radar overlay) and a training overview on the Athletes list.
+- **1.14:** roster history: skill changes since an earlier visit on the Athletes list.
 
 ## 1.7 — Robustness and languages (left over)
 
@@ -61,7 +62,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 
 ## Later / ideas
 
-- [ ] Local snapshots of the roster (localStorage) to show skill changes between visits.
+- [x] Local snapshots of the roster (localStorage) to show skill changes between visits (1.14).
 - [ ] Keyboard shortcuts beyond the palette (e.g. `g a` for Athletes, `g m` for Market).
 - [ ] Mobile layout.
 - [ ] Market: athlete transfer history and bid history pages checked one by one (they get the generic table style so far).
