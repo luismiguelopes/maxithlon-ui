@@ -769,6 +769,7 @@ html.mx-light .mxr-sk.top{color:#0b3d17;}
 .mxr-dl.up{color:var(--good);} .mxr-dl.dn{color:var(--bad);}
 .mxr-dsum{font-weight:700;font-variant-numeric:tabular-nums;color:var(--muted);}
 .mxr-dsum.up{color:var(--good);} .mxr-dsum.dn{color:var(--bad);}
+.mxr-dw{display:inline-flex;align-items:center;white-space:nowrap;}
 .mxr-chg{display:inline-flex;align-items:center;gap:6px;}
 .mxr-chg .l{color:var(--muted);font-size:12px;}
 .mxr-meter{display:flex;align-items:center;gap:6px;justify-content:flex-end;}
@@ -1870,7 +1871,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
           r.inj ? h('span', { class: 'mx-badge bad', title: r.inj }, t('badgeInj')) : null) },
         { k: 'group', label: t('colGroup'), l: true, hide: !!one, sv: (r) => r.gi, td: (r) => { const g = groups[r.gi] || {}; return h('span', { class: 'mxr-grp', style: { background: g.color + '22', color: g.color } }, r.group); } },
         { k: 'age', label: lab.age, sv: (r) => r.age, td: (r) => fmt(r.age) },
-        { k: 'maxid', label: 'MAXID', sv: (r) => r.maxid, td: (r) => [meter(r.maxid, maxMx), deltaTag(r, 'maxid')] },
+        { k: 'maxid', label: 'MAXID', sv: (r) => r.maxid, td: (r) => h('span', { class: 'mxr-dw' }, meter(r.maxid, maxMx), deltaTag(r, 'maxid')) },
         { k: 'fans', label: lab.fans, sv: (r) => r.fans, td: (r) => fmt(r.fans) },
         { k: 'emp', label: lab.emp, sep: true, title: lab.emp, sv: (r) => r.emp.v, td: (r) => [skillCell(r.emp, lab.emp), deltaTag(r, 'emp')] },
         { k: 'forma', label: lab.forma, title: lab.forma, sv: (r) => r.forma.v, td: (r) => [skillCell(r.forma, lab.forma), deltaTag(r, 'forma')] },
@@ -1993,7 +1994,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
         tableWrap.replaceChildren(list.length ? tbl : h('div', { class: 'mx-empty-state' }, t('empty')));
       }
 
-      ui.replaceChildren(cards, overview(), tools1, tools2, compare(), tableWrap, legend);
+      ui.replaceChildren(...[cards, overview(), tools1, tools2, compare(), tableWrap, legend].filter(Boolean));
       renderTable();
     }
 
