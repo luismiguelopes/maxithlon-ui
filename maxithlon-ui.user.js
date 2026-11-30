@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Maxithlon UI+
 // @namespace    v3mpire.maxithlon.uiplus
-// @version      1.13.0
+// @version      1.14.0
 // @description  A modern interface for Maxithlon: dark/light theme, wide layout, roster dashboard with filters and heat map, athlete skill radar and a command palette (Ctrl+K). Works with any site language.
 // @description:pt  Uma interface moderna para o Maxithlon: tema escuro/claro, layout largo, painel do plantel com filtros e mapa de calor, radar de habilidades do atleta e paleta de comandos (Ctrl+K). Funciona com qualquer língua do site.
 // @description:it  Un'interfaccia moderna per Maxithlon: tema scuro/chiaro, layout ampio, pannelli per rosa, mercato e finanze, radar delle abilità e palette dei comandi (Ctrl+K). Funziona con qualsiasi lingua del sito.
@@ -153,6 +153,7 @@
       modRelays: 'Relays', rlAvg: 'Average', rlLegend: 'Average of the four runners, without the substitute (S). Skills colored from 0 to 20.',
       modDevel: 'Training results', dvWeek: 'Last week', dvPrevWeek: 'Week before', dvSeason: (n) => `Season ${n}`, dvAll: 'All', dvUp: 'Rises', dvDown: 'Drops', dvSW: (s, w) => `Season ${s}, week ${w}`, dvPerWeek: 'Rises and drops per week', dvPerWeekAvg: (n) => `${n} rises per week`, dvBySkill: 'By skill', dvByAth: 'By athlete', dvAthUp: 'Athletes who rose', dvSearch: 'Athlete or skill…', dvEmpty: 'No training results for this filter.', dvCsvFile: 'training-results',
       ovNoneTrain: 'Nobody trains this week', ovTitle: 'Training overview', ovTrains: 'Train this week', ovCoach: 'With a coach', ovRisk: 'Fan risk', ovWatch: 'Needs attention', ovOk: 'all fine', ovShow: 'Training overview', ovHide: 'Hide', ovRowT: 'Click to show only this group', ovNoTrain: 'not training', ovRiskT: 'fewer than 5 events in 10 weeks',
+      snapCmp: 'Changes since', snapT: 'Skill changes against an earlier visit to this list, saved only on this browser', snapOff: 'Off', snapLast: 'Last visit', snapW1: '1 week', snapW4: '4 weeks', snapWas: (v, d) => `${v} on ${d}`, snapColT: (d) => `Total change in the 8 skills since ${d}`, snapNew: 'new', snapNewT: 'Not in the list on that day', snapLg: (d) => `change since ${d}`, snapNone: 'Skill changes show from your next visit on another day.', fChg: 'Changed', cChg: (d) => `Changed since ${d}`, cChgS: (u, d) => `+${u} / −${d} skill points`, setSnaps: 'Roster history', setSnapsHint: (n) => `${n} days saved on this browser, to show skill changes on the Athletes list`, setSnapsClear: 'Clear',
       cmpCol: 'Cmp', cmpColT: 'Select up to 4 athletes to compare their skills', cmpTitle: 'Comparison', cmpPick: 'Tick one more athlete in the table to compare.', cmpClear: 'Clear', cmpSkill: 'Skill', cmpMixed: 'Specialty skills differ between groups',
       modAthDevel: 'Athlete development', ahChanges: 'Changes', ahNet: 'Net change', ahLast: 'Last change', ahChart: 'Skill history', ahChartS: 'value after each week with a change', ahStart: 'Start', ahLatest: 'Latest', ahBefore: 'before', ahEmpty: 'No skill changes recorded for this athlete yet.', ahKeyT: 'Hover or click a skill to pick out its line',
     },
@@ -218,6 +219,7 @@
       modRelays: 'Estafetas', rlAvg: 'Média', rlLegend: 'Média dos quatro atletas, sem o suplente (S). Habilidades coloridas de 0 a 20.',
       modDevel: 'Resultados dos treinos', dvWeek: 'Última semana', dvPrevWeek: 'Semana anterior', dvSeason: (n) => `Época ${n}`, dvAll: 'Todas', dvUp: 'Subidas', dvDown: 'Descidas', dvSW: (s, w) => `Época ${s}, semana ${w}`, dvPerWeek: 'Subidas e descidas por semana', dvPerWeekAvg: (n) => `${n} subidas por semana`, dvBySkill: 'Por habilidade', dvByAth: 'Por atleta', dvAthUp: 'Atletas que subiram', dvSearch: 'Atleta ou habilidade…', dvEmpty: 'Nenhum resultado de treino com este filtro.', dvCsvFile: 'resultados-treinos',
       ovNoneTrain: 'Ninguém treina esta semana', ovTitle: 'Resumo do treino', ovTrains: 'Treinam esta semana', ovCoach: 'Com treinador', ovRisk: 'Risco de adeptos', ovWatch: 'A ter em atenção', ovOk: 'tudo bem', ovShow: 'Resumo do treino', ovHide: 'Esconder', ovRowT: 'Clica para ver só este grupo', ovNoTrain: 'não treina', ovRiskT: 'menos de 5 provas em 10 semanas',
+      snapCmp: 'Alterações desde', snapT: 'Alterações das habilidades face a uma visita anterior a esta lista, guardadas só neste navegador', snapOff: 'Não', snapLast: 'Última visita', snapW1: '1 semana', snapW4: '4 semanas', snapWas: (v, d) => `${v} a ${d}`, snapColT: (d) => `Variação total das 8 habilidades desde ${d}`, snapNew: 'novo', snapNewT: 'Não estava na lista nesse dia', snapLg: (d) => `variação desde ${d}`, snapNone: 'As alterações das habilidades aparecem a partir da próxima visita noutro dia.', fChg: 'Com alterações', cChg: (d) => `Alterações desde ${d}`, cChgS: (u, d) => `+${u} / −${d} pontos de habilidade`, setSnaps: 'Histórico do plantel', setSnapsHint: (n) => `${n} dias guardados neste navegador, para mostrar as alterações na lista de atletas`, setSnapsClear: 'Limpar',
       cmpCol: 'Comp.', cmpColT: 'Escolhe até 4 atletas para comparar as habilidades', cmpTitle: 'Comparação', cmpPick: 'Marca mais um atleta na tabela para comparar.', cmpClear: 'Limpar', cmpSkill: 'Habilidade', cmpMixed: 'As habilidades da especialidade variam entre grupos',
       modAthDevel: 'Evolução do atleta', ahChanges: 'Alterações', ahNet: 'Saldo', ahLast: 'Última alteração', ahChart: 'Histórico das habilidades', ahChartS: 'valor no fim de cada semana com alterações', ahStart: 'Início', ahLatest: 'Mais recente', ahBefore: 'antes', ahEmpty: 'Ainda não há alterações de habilidades registadas para este atleta.', ahKeyT: 'Passa o rato ou clica numa habilidade para destacar a linha',
     },
@@ -283,6 +285,7 @@
       modRelays: 'Staffette', rlAvg: 'Media', rlLegend: 'Media dei quattro atleti, senza la riserva (S). Abilità colorate da 0 a 20.',
       modDevel: 'Risultati allenamenti', dvWeek: 'Ultima settimana', dvPrevWeek: 'Settimana precedente', dvSeason: (n) => `Stagione ${n}`, dvAll: 'Tutte', dvUp: 'Aumenti', dvDown: 'Cali', dvSW: (s, w) => `Stagione ${s}, settimana ${w}`, dvPerWeek: 'Aumenti e cali per settimana', dvPerWeekAvg: (n) => `${n} aumenti a settimana`, dvBySkill: 'Per abilità', dvByAth: 'Per atleta', dvAthUp: 'Atleti migliorati', dvSearch: 'Atleta o abilità…', dvEmpty: 'Nessun risultato con questo filtro.', dvCsvFile: 'risultati-allenamenti',
       ovNoneTrain: 'Nessuno si allena questa settimana', ovTitle: 'Panoramica allenamento', ovTrains: 'Si allenano questa settimana', ovCoach: 'Con allenatore', ovRisk: 'Rischio tifosi', ovWatch: "Da tenere d'occhio", ovOk: 'tutto ok', ovShow: 'Panoramica allenamento', ovHide: 'Nascondi', ovRowT: 'Clicca per vedere solo questo gruppo', ovNoTrain: 'non si allena', ovRiskT: 'meno di 5 gare in 10 settimane',
+      snapCmp: 'Variazioni dal', snapT: 'Variazioni delle abilità rispetto a una visita precedente a questa lista, salvate solo in questo browser', snapOff: 'No', snapLast: 'Ultima visita', snapW1: '1 settimana', snapW4: '4 settimane', snapWas: (v, d) => `${v} il ${d}`, snapColT: (d) => `Variazione totale delle 8 abilità dal ${d}`, snapNew: 'nuovo', snapNewT: 'Non era nella lista quel giorno', snapLg: (d) => `variazione dal ${d}`, snapNone: 'Le variazioni delle abilità compaiono dalla prossima visita in un altro giorno.', fChg: 'Con variazioni', cChg: (d) => `Variazioni dal ${d}`, cChgS: (u, d) => `+${u} / −${d} punti abilità`, setSnaps: 'Storico della rosa', setSnapsHint: (n) => `${n} giorni salvati in questo browser, per mostrare le variazioni nella lista atleti`, setSnapsClear: 'Cancella',
       cmpCol: 'Conf.', cmpColT: 'Seleziona fino a 4 atleti per confrontarne le abilità', cmpTitle: 'Confronto', cmpPick: 'Seleziona un altro atleta nella tabella per confrontare.', cmpClear: 'Pulisci', cmpSkill: 'Abilità', cmpMixed: 'Le abilità di specialità cambiano tra i gruppi',
       modAthDevel: 'Sviluppo atleta', ahChanges: 'Variazioni', ahNet: 'Saldo', ahLast: 'Ultima variazione', ahChart: 'Storico abilità', ahChartS: 'valore a fine settimana con variazioni', ahStart: 'Inizio', ahLatest: 'Più recente', ahBefore: 'prima', ahEmpty: 'Nessuna variazione di abilità registrata per questo atleta.', ahKeyT: "Passa o clicca su un'abilità per evidenziarne la linea",
     },
@@ -348,6 +351,7 @@
       modRelays: 'Relevos', rlAvg: 'Media', rlLegend: 'Media de los cuatro atletas, sin el suplente (S). Habilidades coloreadas de 0 a 20.',
       modDevel: 'Resultados de entrenamientos', dvWeek: 'Última semana', dvPrevWeek: 'Semana anterior', dvSeason: (n) => `Temporada ${n}`, dvAll: 'Todas', dvUp: 'Subidas', dvDown: 'Bajadas', dvSW: (s, w) => `Temporada ${s}, semana ${w}`, dvPerWeek: 'Subidas y bajadas por semana', dvPerWeekAvg: (n) => `${n} subidas por semana`, dvBySkill: 'Por habilidad', dvByAth: 'Por atleta', dvAthUp: 'Atletas que subieron', dvSearch: 'Atleta o habilidad…', dvEmpty: 'Ningún resultado con este filtro.', dvCsvFile: 'resultados-entrenamientos',
       ovNoneTrain: 'Nadie entrena esta semana', ovTitle: 'Resumen del entrenamiento', ovTrains: 'Entrenan esta semana', ovCoach: 'Con entrenador', ovRisk: 'Riesgo de aficionados', ovWatch: 'A vigilar', ovOk: 'todo bien', ovShow: 'Resumen del entrenamiento', ovHide: 'Ocultar', ovRowT: 'Haz clic para ver solo este grupo', ovNoTrain: 'no entrena', ovRiskT: 'menos de 5 pruebas en 10 semanas',
+      snapCmp: 'Cambios desde', snapT: 'Cambios de las habilidades respecto a una visita anterior a esta lista, guardados solo en este navegador', snapOff: 'No', snapLast: 'Última visita', snapW1: '1 semana', snapW4: '4 semanas', snapWas: (v, d) => `${v} el ${d}`, snapColT: (d) => `Cambio total de las 8 habilidades desde el ${d}`, snapNew: 'nuevo', snapNewT: 'No estaba en la lista ese día', snapLg: (d) => `cambio desde el ${d}`, snapNone: 'Los cambios de las habilidades aparecen desde tu próxima visita otro día.', fChg: 'Con cambios', cChg: (d) => `Cambios desde el ${d}`, cChgS: (u, d) => `+${u} / −${d} puntos de habilidad`, setSnaps: 'Historial de la plantilla', setSnapsHint: (n) => `${n} días guardados en este navegador, para mostrar los cambios en la lista de atletas`, setSnapsClear: 'Borrar',
       cmpCol: 'Comp.', cmpColT: 'Elige hasta 4 atletas para comparar sus habilidades', cmpTitle: 'Comparación', cmpPick: 'Marca otro atleta en la tabla para comparar.', cmpClear: 'Limpiar', cmpSkill: 'Habilidad', cmpMixed: 'Las habilidades de especialidad cambian entre grupos',
       modAthDevel: 'Evolución del atleta', ahChanges: 'Cambios', ahNet: 'Saldo', ahLast: 'Último cambio', ahChart: 'Historial de habilidades', ahChartS: 'valor al final de cada semana con cambios', ahStart: 'Inicio', ahLatest: 'Más reciente', ahBefore: 'antes', ahEmpty: 'Aún no hay cambios de habilidades para este atleta.', ahKeyT: 'Pasa el ratón o haz clic en una habilidad para resaltar su línea',
     },
@@ -413,6 +417,7 @@
       modRelays: 'Relais', rlAvg: 'Moyenne', rlLegend: 'Moyenne des quatre athlètes, sans le remplaçant (S). Compétences colorées de 0 à 20.',
       modDevel: "Résultats d'entraînement", dvWeek: 'Dernière semaine', dvPrevWeek: 'Semaine précédente', dvSeason: (n) => `Saison ${n}`, dvAll: 'Toutes', dvUp: 'Hausses', dvDown: 'Baisses', dvSW: (s, w) => `Saison ${s}, semaine ${w}`, dvPerWeek: 'Hausses et baisses par semaine', dvPerWeekAvg: (n) => `${n} hausses par semaine`, dvBySkill: 'Par compétence', dvByAth: 'Par athlète', dvAthUp: 'Athlètes en progrès', dvSearch: 'Athlète ou compétence…', dvEmpty: 'Aucun résultat pour ce filtre.', dvCsvFile: 'resultats-entrainement',
       ovNoneTrain: "Personne ne s'entraîne cette semaine", ovTitle: "Aperçu de l'entraînement", ovTrains: "S'entraînent cette semaine", ovCoach: 'Avec entraîneur', ovRisk: 'Risque de supporters', ovWatch: 'À surveiller', ovOk: 'tout va bien', ovShow: "Aperçu de l'entraînement", ovHide: 'Masquer', ovRowT: 'Cliquer pour ne voir que ce groupe', ovNoTrain: "ne s'entraîne pas", ovRiskT: 'moins de 5 épreuves en 10 semaines',
+      snapCmp: 'Évolution depuis', snapT: "Évolution des compétences par rapport à une visite précédente de cette liste, enregistrée uniquement dans ce navigateur", snapOff: 'Non', snapLast: 'Dernière visite', snapW1: '1 semaine', snapW4: '4 semaines', snapWas: (v, d) => `${v} le ${d}`, snapColT: (d) => `Évolution totale des 8 compétences depuis le ${d}`, snapNew: 'nouveau', snapNewT: "N'était pas dans la liste ce jour-là", snapLg: (d) => `évolution depuis le ${d}`, snapNone: "L'évolution des compétences s'affiche à partir de votre prochaine visite un autre jour.", fChg: 'Avec évolution', cChg: (d) => `Évolution depuis le ${d}`, cChgS: (u, d) => `+${u} / −${d} points de compétence`, setSnaps: "Historique de l'effectif", setSnapsHint: (n) => `${n} jours enregistrés dans ce navigateur, pour montrer l'évolution dans la liste des athlètes`, setSnapsClear: 'Effacer',
       cmpCol: 'Comp.', cmpColT: "Choisir jusqu'à 4 athlètes pour comparer leurs compétences", cmpTitle: 'Comparaison', cmpPick: 'Cochez un autre athlète dans le tableau pour comparer.', cmpClear: 'Effacer', cmpSkill: 'Compétence', cmpMixed: 'Les compétences de spécialité diffèrent selon le groupe',
       modAthDevel: "Évolution de l'athlète", ahChanges: 'Changements', ahNet: 'Solde', ahLast: 'Dernier changement', ahChart: 'Historique des compétences', ahChartS: 'valeur en fin de semaine avec changements', ahStart: 'Début', ahLatest: 'Plus récent', ahBefore: 'avant', ahEmpty: 'Aucun changement de compétence enregistré pour cet athlète.', ahKeyT: 'Survolez ou cliquez une compétence pour mettre sa ligne en avant',
     },
@@ -478,6 +483,7 @@
       modRelays: 'Staffeln', rlAvg: 'Schnitt', rlLegend: 'Schnitt der vier Läufer, ohne Ersatz (S). Fähigkeiten von 0 bis 20 eingefärbt.',
       modDevel: 'Trainingsergebnisse', dvWeek: 'Letzte Woche', dvPrevWeek: 'Vorwoche', dvSeason: (n) => `Saison ${n}`, dvAll: 'Alle', dvUp: 'Anstiege', dvDown: 'Rückgänge', dvSW: (s, w) => `Saison ${s}, Woche ${w}`, dvPerWeek: 'Anstiege und Rückgänge pro Woche', dvPerWeekAvg: (n) => `${n} Anstiege pro Woche`, dvBySkill: 'Nach Fähigkeit', dvByAth: 'Nach Athlet', dvAthUp: 'Athleten mit Anstieg', dvSearch: 'Athlet oder Fähigkeit…', dvEmpty: 'Keine Ergebnisse für diesen Filter.', dvCsvFile: 'trainingsergebnisse',
       ovNoneTrain: 'Niemand trainiert diese Woche', ovTitle: 'Trainingsübersicht', ovTrains: 'Trainieren diese Woche', ovCoach: 'Mit Trainer', ovRisk: 'Fan-Risiko', ovWatch: 'Im Blick behalten', ovOk: 'alles gut', ovShow: 'Trainingsübersicht', ovHide: 'Ausblenden', ovRowT: 'Klicken, um nur diese Gruppe zu zeigen', ovNoTrain: 'trainiert nicht', ovRiskT: 'weniger als 5 Wettkämpfe in 10 Wochen',
+      snapCmp: 'Änderungen seit', snapT: 'Änderungen der Fähigkeiten gegenüber einem früheren Besuch dieser Liste, nur in diesem Browser gespeichert', snapOff: 'Aus', snapLast: 'Letzter Besuch', snapW1: '1 Woche', snapW4: '4 Wochen', snapWas: (v, d) => `${v} am ${d}`, snapColT: (d) => `Gesamtänderung der 8 Fähigkeiten seit ${d}`, snapNew: 'neu', snapNewT: 'An diesem Tag nicht in der Liste', snapLg: (d) => `Änderung seit ${d}`, snapNone: 'Änderungen der Fähigkeiten erscheinen ab deinem nächsten Besuch an einem anderen Tag.', fChg: 'Geändert', cChg: (d) => `Geändert seit ${d}`, cChgS: (u, d) => `+${u} / −${d} Fähigkeitspunkte`, setSnaps: 'Kaderverlauf', setSnapsHint: (n) => `${n} Tage in diesem Browser gespeichert, um Änderungen in der Athletenliste zu zeigen`, setSnapsClear: 'Löschen',
       cmpCol: 'Vgl.', cmpColT: 'Bis zu 4 Athleten auswählen, um ihre Fähigkeiten zu vergleichen', cmpTitle: 'Vergleich', cmpPick: 'Noch einen Athleten in der Tabelle ankreuzen, um zu vergleichen.', cmpClear: 'Leeren', cmpSkill: 'Fähigkeit', cmpMixed: 'Die Spezialfähigkeiten unterscheiden sich je nach Gruppe',
       modAthDevel: 'Athletenentwicklung', ahChanges: 'Änderungen', ahNet: 'Saldo', ahLast: 'Letzte Änderung', ahChart: 'Fähigkeitsverlauf', ahChartS: 'Wert am Ende jeder Woche mit Änderung', ahStart: 'Anfang', ahLatest: 'Neueste', ahBefore: 'vorher', ahEmpty: 'Für diesen Athleten sind noch keine Änderungen erfasst.', ahKeyT: 'Fähigkeit überfahren oder anklicken, um ihre Linie hervorzuheben',
     },
@@ -759,6 +765,12 @@ html.mx-light .mxr-sk.top{color:#0b3d17;}
 .mxr-sk.upd{outline:1.5px solid #58a6ff;outline-offset:-1.5px;}
 .mxr-sk.low{color:var(--bad)!important;font-weight:800;}
 .mxr-sk.high{color:var(--good)!important;font-weight:800;}
+.mxr-dl{font-size:9.5px;font-weight:700;margin-left:2px;vertical-align:super;line-height:0;font-variant-numeric:tabular-nums;}
+.mxr-dl.up{color:var(--good);} .mxr-dl.dn{color:var(--bad);}
+.mxr-dsum{font-weight:700;font-variant-numeric:tabular-nums;color:var(--muted);}
+.mxr-dsum.up{color:var(--good);} .mxr-dsum.dn{color:var(--bad);}
+.mxr-chg{display:inline-flex;align-items:center;gap:6px;}
+.mxr-chg .l{color:var(--muted);font-size:12px;}
 .mxr-meter{display:flex;align-items:center;gap:6px;justify-content:flex-end;}
 .mxr-meter i{display:block;height:5px;border-radius:9px;background:var(--accent);opacity:.85;}
 .mxr-meter span{min-width:34px;text-align:right;font-variant-numeric:tabular-nums;}
@@ -1559,6 +1571,8 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
           })))),
           row(t('setDensity'), seg([['comfortable', t('setComfortable')], ['compact', t('setCompact')]], settings.density, (v) => { settings.density = v; saveSettings(); applySettings(); render(); })),
           row(t('setMenu'), seg([['full', t('setMenuFull')], ['rail', t('setMenuRail')]], settings.menu, (v) => { settings.menu = v; saveSettings(); applySettings(); render(); })),
+          row(t('setSnaps'), h('button', { class: 'mx-btn', disabled: !loadSnaps().length, onclick: () => { localStorage.removeItem('mxui.snapshots'); render(); } }, t('setSnapsClear')),
+            t('setSnapsHint', loadSnaps().length)),
           h('div', { class: 'mx-set-sub' }, t('setModules')),
           MODULES.filter((m) => m.label).map((m) => h('label', { class: 'mx-set-mod' },
             h('input', { type: 'checkbox', checked: moduleOn(m.k), onchange: (e) => {
@@ -1729,6 +1743,53 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
     return { groups, alias, aid, idxOf, get: (name, athleteId) => { const i = idxOf(name, athleteId); return i >= 0 ? groups[i] || null : null; }, has: Object.keys(groups).length > 0 };
   }
 
+  /*
+   * Roster snapshots: our athletes' figures, by athlete id, saved on each visit to the
+   * Athletes list (and the academy list), so the panel can show what changed since an
+   * earlier day. One snapshot per day (the latest visit); after 8 days only the latest
+   * of each week is kept, for up to 10 weeks. Nothing but this page's own rows is read.
+   */
+  const SNAP_KEYS = ['maxid', 'emp', 'forma', ...BASE.map((b) => b.k), 's1', 's2'];
+  const SNAP_SKILLS = [...BASE.map((b) => b.k), 's1', 's2'];
+  const pad2 = (n) => String(n).padStart(2, '0');
+  const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  const dayNum = (k) => Math.round(Date.UTC(+k.slice(0, 4), +k.slice(5, 7) - 1, +k.slice(8, 10)) / 864e5);
+  const dayLabel = (k) => new Date(dayNum(k) * 864e5).toLocaleDateString(LOCALE, { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const snapVal = (r, k) => (k === 'maxid' ? r.maxid : r[k]?.v) ?? null;
+  function loadSnaps() {
+    const s = LS.get('snapshots', null);
+    return s && s.v === 1 && Array.isArray(s.list) ? s.list : [];
+  }
+  function saveSnapshot(rows) {
+    const today = dayKey(), n0 = dayNum(today);
+    const a = {};
+    rows.forEach((r) => { const id = aidOf(r.href); if (id) a[id] = SNAP_KEYS.map((k) => snapVal(r, k)); });
+    if (!Object.keys(a).length) return;
+    const old = loadSnaps();
+    // the roster and the academy lists fill the same day's snapshot
+    const merged = Object.assign({}, old.find((s) => s.d === today)?.a, a);
+    const list = [...old.filter((s) => s.d !== today && s.d < today), { d: today, a: merged }].sort((x, y) => (x.d < y.d ? -1 : 1));
+    const keep = [], weeks = new Set();
+    for (let i = list.length - 1; i >= 0; i--) {
+      const s = list[i], age = n0 - dayNum(s.d);
+      if (age <= 8) keep.unshift(s);
+      else if (age <= 70) { const w = Math.floor(dayNum(s.d) / 7); if (!weeks.has(w)) { weeks.add(w); keep.unshift(s); } }
+    }
+    LS.set('snapshots', { v: 1, list: keep });
+  }
+  // The snapshot to compare with: the last day before today, or the latest one at least
+  // 1 or 4 weeks old (the oldest there is when the history is shorter than that).
+  function snapBase(mode) {
+    if (mode === 'off') return null;
+    const today = dayKey(), n0 = dayNum(today);
+    const past = loadSnaps().filter((s) => s.d < today);
+    if (!past.length) return null;
+    if (mode === 'last') return past[past.length - 1];
+    const days = mode === 'w4' ? 28 : 7;
+    const older = past.filter((s) => n0 - dayNum(s.d) >= days);
+    return older.length ? older[older.length - 1] : past[0];
+  }
+
   function rosterPage() {
     const host = $('.page_details');
     const first = $('#atleti1');
@@ -1741,8 +1802,35 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
     if (!foreignClubPage() && !youthPage) saveRosterAverages(rows, groups);
     const stKey = youthPage ? 'rosterYouth' : 'roster';
 
-    const st = Object.assign({ grp: 'all', gender: 'all', q: '', flags: [], sort: { k: 'maxid', d: -1 }, heat: true, orig: false, cmp: [], ov: true }, LS.get(stKey, {}));
-    const save = () => LS.set(stKey, { grp: st.grp, gender: st.gender, sort: st.sort, heat: st.heat, flags: st.flags, cmp: st.cmp, ov: st.ov });
+    const st = Object.assign({ grp: 'all', gender: 'all', q: '', flags: [], sort: { k: 'maxid', d: -1 }, heat: true, orig: false, cmp: [], ov: true, chg: 'last' }, LS.get(stKey, {}));
+    const save = () => LS.set(stKey, { grp: st.grp, gender: st.gender, sort: st.sort, heat: st.heat, flags: st.flags, cmp: st.cmp, ov: st.ov, chg: st.chg });
+
+    // changes since an earlier visit (our own lists only; another club's list is never saved)
+    const own = !foreignClubPage();
+    if (own) { try { saveSnapshot(rows); } catch (e) { console.warn('[UI+] snapshot', e); } }
+    let base = null;
+    const applyBase = () => {
+      base = own ? snapBase(st.chg) : null;
+      rows.forEach((r) => {
+        const id = aidOf(r.href), was = base && id ? base.a[id] : null;
+        r.was = null; r.dSum = null; r.isNew = !!base && !was;
+        if (!was) return;
+        r.was = {}; r.dSum = 0;
+        SNAP_KEYS.forEach((k, i) => {
+          const now = snapVal(r, k), then = was[i];
+          if (now != null && then != null && now !== then) r.was[k] = then;
+        });
+        SNAP_SKILLS.forEach((k) => { if (r.was[k] != null) r.dSum += snapVal(r, k) - r.was[k]; });
+      });
+    };
+    applyBase();
+    const changed = (r) => !!r.was && SNAP_SKILLS.some((k) => r.was[k] != null);
+    const delta = (r, k) => (r.was && r.was[k] != null ? snapVal(r, k) - r.was[k] : 0);
+    const deltaTag = (r, k) => {
+      const d = delta(r, k);
+      if (!d) return null;
+      return h('sup', { class: 'mxr-dl ' + (d > 0 ? 'up' : 'dn'), title: t('snapWas', fmt(r.was[k]), dayLabel(base.d)) }, (d > 0 ? '+' : '−') + fmt(Math.abs(d)));
+    };
     // athletes picked for the comparison, by id (or name when there is no link); gone ones are dropped
     const rid = (r) => aidOf(r.href) || r.name;
     st.cmp = (st.cmp || []).filter((id) => rows.some((r) => rid(r) === id)).slice(0, 4);
@@ -1782,14 +1870,18 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
           r.inj ? h('span', { class: 'mx-badge bad', title: r.inj }, t('badgeInj')) : null) },
         { k: 'group', label: t('colGroup'), l: true, hide: !!one, sv: (r) => r.gi, td: (r) => { const g = groups[r.gi] || {}; return h('span', { class: 'mxr-grp', style: { background: g.color + '22', color: g.color } }, r.group); } },
         { k: 'age', label: lab.age, sv: (r) => r.age, td: (r) => fmt(r.age) },
-        { k: 'maxid', label: 'MAXID', sv: (r) => r.maxid, td: (r) => meter(r.maxid, maxMx) },
+        { k: 'maxid', label: 'MAXID', sv: (r) => r.maxid, td: (r) => [meter(r.maxid, maxMx), deltaTag(r, 'maxid')] },
         { k: 'fans', label: lab.fans, sv: (r) => r.fans, td: (r) => fmt(r.fans) },
-        { k: 'emp', label: lab.emp, sep: true, title: lab.emp, sv: (r) => r.emp.v, td: (r) => skillCell(r.emp, lab.emp) },
-        { k: 'forma', label: lab.forma, title: lab.forma, sv: (r) => r.forma.v, td: (r) => skillCell(r.forma, lab.forma) },
-        ...BASE.map((b, i) => ({ k: b.k, label: lab.base[i], title: lab.base[i], sep: i === 0, sv: (r) => r[b.k].v, td: (r) => skillCell(r[b.k], lab.base[i]) })),
-        { k: 's1', label: one ? one.spec[0] : t('spec1'), title: one ? one.spec[0] : t('spec1T'), sep: true, sv: (r) => r.s1.v, td: (r) => skillCell(r.s1, r.spec[0]) },
-        { k: 's2', label: one ? one.spec[1] : t('spec2'), title: one ? one.spec[1] : t('spec2T'), sv: (r) => r.s2.v, td: (r) => skillCell(r.s2, r.spec[1]) },
+        { k: 'emp', label: lab.emp, sep: true, title: lab.emp, sv: (r) => r.emp.v, td: (r) => [skillCell(r.emp, lab.emp), deltaTag(r, 'emp')] },
+        { k: 'forma', label: lab.forma, title: lab.forma, sv: (r) => r.forma.v, td: (r) => [skillCell(r.forma, lab.forma), deltaTag(r, 'forma')] },
+        ...BASE.map((b, i) => ({ k: b.k, label: lab.base[i], title: lab.base[i], sep: i === 0, sv: (r) => r[b.k].v, td: (r) => [skillCell(r[b.k], lab.base[i]), deltaTag(r, b.k)] })),
+        { k: 's1', label: one ? one.spec[0] : t('spec1'), title: one ? one.spec[0] : t('spec1T'), sep: true, sv: (r) => r.s1.v, td: (r) => [skillCell(r.s1, r.spec[0]), deltaTag(r, 's1')] },
+        { k: 's2', label: one ? one.spec[1] : t('spec2'), title: one ? one.spec[1] : t('spec2T'), sv: (r) => r.s2.v, td: (r) => [skillCell(r.s2, r.spec[1]), deltaTag(r, 's2')] },
         { k: 'total', label: 'Σ', title: t('totalT'), sep: true, sv: (r) => r.total, td: (r) => meter(r.total, maxT) },
+        { k: 'delta', label: 'Δ', title: base ? t('snapColT', dayLabel(base.d)) : null, hide: !base, sv: (r) => r.dSum, td: (r) => (r.isNew
+          ? h('span', { class: 'mx-badge pill', title: t('snapNewT') }, t('snapNew'))
+          : r.dSum ? h('span', { class: 'mxr-dsum ' + (r.dSum > 0 ? 'up' : 'dn'), title: SNAP_SKILLS.filter((k) => r.was[k] != null).map((k) => `${k === 's1' ? r.spec[0] : k === 's2' ? r.spec[1] : lab.base[BASE.findIndex((b) => b.k === k)]}: ${fmt(r.was[k])} → ${fmt(snapVal(r, k))}`).join('\n') }, (r.dSum > 0 ? '+' : '−') + fmt(Math.abs(r.dSum)))
+            : h('span', { class: 'mxr-dsum' }, '–')) },
         { k: 'train', label: t('colTrain'), sep: true, title: t('colTrainT'), sv: (r) => (r.trainOk ? 1 : 0), td: (r) => h('span', { class: r.trainOk ? 'mxr-ok' : 'mxr-no', title: r.trainTip }, r.trainOk ? '✓' : '✕') },
         { k: 'ev', label: t('colEv'), title: t('colEvT'), hide: noEv, sv: (r) => r.ev, td: (r) => h('span', { class: 'mx-badge pill ' + (r.evRisk ? 'bad' : 'good'), title: r.evTip, style: { cursor: 'help' } }, (r.ev ?? '–') + '/10') },
         { k: 'coach', label: lab.coach, title: t('colCoachT'), sv: (r) => (r.coach ? 1 : 0), td: (r) => h('span', { class: r.coach ? 'mxr-ok' : 'mxr-no', title: r.coachTip }, r.coach ? '✓' : '✕') },
@@ -1802,7 +1894,9 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
       { k: 'sale', label: t('fSale'), test: (r) => !!r.sale },
       { k: 'inj', label: t('fInj'), test: (r) => !!r.inj },
       { k: 'nocoach', label: t('fNoCoach'), test: (r) => !r.coach },
+      { k: 'chg', label: t('fChg'), test: (r) => changed(r), on: () => !!base },
     ].filter(Boolean);
+    const flagsNow = () => FLAGS.filter((f) => !f.on || f.on());
     st.flags = st.flags.filter((k) => FLAGS.some((f) => f.k === k));
 
     function view() {
@@ -1810,7 +1904,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
       return rows.filter((r) => (st.grp === 'all' || r.group === st.grp)
         && (st.gender === 'all' || r.gender === st.gender)
         && (!q || r.name.toLowerCase().includes(q) || (r.flagTitle || '').toLowerCase().includes(q))
-        && st.flags.every((fk) => FLAGS.find((f) => f.k === fk)?.test(r)));
+        && flagsNow().every((f) => !st.flags.includes(f.k) || f.test(r)));
     }
 
     function exportCSV() {
@@ -1840,6 +1934,9 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
       const card = (k, v, s, cls, onclick, extra) => tile(k, v, s, { cls, onclick, title: onclick ? t('clickFilter') : null, extra });
       const toggleFlag = (k) => () => { st.flags = st.flags.includes(k) ? st.flags.filter((x) => x !== k) : [...st.flags, k]; save(); render(); };
 
+      // skill rises and drops since the chosen day, over the 8 skills
+      let nUp = 0, nDown = 0;
+      all.forEach((r) => SNAP_SKILLS.forEach((k) => { const d = delta(r, k); if (d > 0) nUp += d; else if (d < 0) nDown -= d; }));
       const nNoTrain = cnt((r) => !r.trainOk), nRisk = cnt((r) => r.evRisk), nSale = cnt((r) => !!r.sale), nInj = cnt((r) => !!r.inj), nNoCoach = cnt((r) => !r.coach);
       const cards = h('div', { class: 'mx-tiles' },
         card(t('cAthletes'), all.length, youthPage ? null : t('cAthletesS', all.length - youth, youth), '', null,
@@ -1852,6 +1949,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
         card(t('cInj'), nInj, nInj ? t('cInjS') : t('cInjOk'), nInj ? 'bad' : 'good', toggleFlag('inj')),
         card(t('cSale'), nSale, '', '', toggleFlag('sale')),
         card(t('cNoCoach'), nNoCoach, '', nNoCoach ? 'warn' : 'good', toggleFlag('nocoach')),
+        base ? card(t('cChg', dayLabel(base.d)), cnt(changed), t('cChgS', nUp, nDown), nDown > nUp ? 'warn' : nUp ? 'good' : '', toggleFlag('chg')) : null,
       );
 
       // ----- toolbar -----
@@ -1863,8 +1961,11 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
         groups.map((g) => gChip(g.name, g.name, cnt((r) => r.group === g.name), g.color)));
       const tools2 = h('div', { class: 'mxr-tools' },
         ['all', 'M', 'F'].map((g) => h('button', { class: 'mx-chip' + (st.gender === g ? ' on' : ''), onclick: () => { st.gender = g; save(); render(); } }, g === 'all' ? t('both') : g === 'M' ? t('maleChip') : t('femaleChip'))),
-        FLAGS.map((f) => h('button', { class: 'mx-chip' + (st.flags.includes(f.k) ? ' on' : ''), onclick: toggleFlag(f.k) }, f.label)),
+        flagsNow().map((f) => h('button', { class: 'mx-chip' + (st.flags.includes(f.k) ? ' on' : ''), onclick: toggleFlag(f.k) }, f.label)),
         h('div', { class: 'mxr-search' }, search),
+        own ? h('div', { class: 'mxr-chg', title: t('snapT') }, h('span', { class: 'l' }, t('snapCmp')),
+          h('div', { class: 'mx-seg' }, [['off', t('snapOff')], ['last', t('snapLast')], ['w1', t('snapW1')], ['w4', t('snapW4')]].map(([v, label]) =>
+            h('button', { class: 'mx-seg-b' + (st.chg === v ? ' on' : ''), onclick: () => { st.chg = v; save(); applyBase(); render(); } }, label)))) : null,
         h('button', { class: 'mx-btn', title: t('heatT'), onclick: () => { st.heat = !st.heat; save(); render(); } }, st.heat ? t('heatOn') : t('heatOff')),
         h('button', { class: 'mx-btn', title: t('csvT'), onclick: exportCSV }, '⇩ CSV'),
         h('button', { class: 'mx-btn', title: t('origT'), onclick: () => { st.orig = !st.orig; applyOrig(); render(); } }, st.orig ? t('origHide') : t('origShow')));
@@ -1875,6 +1976,9 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
         h('span', {}, h('b', {}, t('lgBold')), ' ≥ 10 · ', h('b', {}, t('lgTop')), ' ≥ 15'),
         h('span', {}, t('lgOutline'), h('span', { style: { color: 'var(--bad)' } }, t('lgDown')), ' · ', h('span', { style: { color: 'var(--good)' } }, t('lgUp')), ' · ', h('span', { style: { color: '#58a6ff' } }, t('lgUpd'))),
         h('span', {}, lab.forma + ': ', h('span', { style: { color: 'var(--bad)' } }, t('formLow')), ' · ', h('span', { style: { color: 'var(--good)' } }, t('formHigh'))),
+        own && st.chg !== 'off' ? h('span', {}, base
+          ? [h('sup', { class: 'mxr-dl up' }, '+1'), ' ', h('sup', { class: 'mxr-dl dn' }, '−1'), ' ', t('snapLg', dayLabel(base.d))]
+          : t('snapNone')) : null,
         h('span', {}, t('lgHelp')));
 
       function renderTable() {
