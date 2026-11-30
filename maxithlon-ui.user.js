@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Maxithlon UI+
 // @namespace    v3mpire.maxithlon.uiplus
-// @version      1.17.0
+// @version      1.17.1
 // @description  A modern interface for Maxithlon: dark/light theme, wide layout, roster dashboard with filters and heat map, athlete skill radar and a command palette (Ctrl+K). Works with any site language.
 // @description:pt  Uma interface moderna para o Maxithlon: tema escuro/claro, layout largo, painel do plantel com filtros e mapa de calor, radar de habilidades do atleta e paleta de comandos (Ctrl+K). Funciona com qualquer língua do site.
 // @description:it  Un'interfaccia moderna per Maxithlon: tema scuro/chiaro, layout ampio, pannelli per rosa, mercato e finanze, radar delle abilità e palette dei comandi (Ctrl+K). Funziona con qualsiasi lingua del sito.
@@ -848,6 +848,11 @@ html.mx .page_details tr.mx-st-hide{display:none;}
 .mx-st-to{margin-left:8px;font-weight:700;font-size:12px;white-space:nowrap;}
 .mx-st-to.up{color:var(--good);} .mx-st-to.dn{color:var(--bad);}
 @media (max-width:900px){.mx-st{grid-template-columns:1fr;}}
+.mx-empty-box{display:none!important;}
+html.mx a.admin-btn{display:inline-flex!important;align-items:center;gap:6px;padding:7px 14px!important;border-radius:9px!important;border:1px solid var(--border)!important;background:var(--surface)!important;color:var(--text)!important;font:600 12.5px/1.2 var(--font)!important;text-decoration:none!important;box-shadow:none!important;}
+html.mx a.admin-btn:hover{border-color:var(--accent)!important;color:var(--accent)!important;}
+html.mx input[type=date],html.mx input[type=datetime-local],html.mx input[type=time]{background:var(--surface2)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:8px;padding:5px 8px;}
+html.mx-dark input[type=date],html.mx-dark input[type=datetime-local],html.mx-dark input[type=time]{color-scheme:dark;}
 .mxr-dw{display:inline-flex;align-items:center;white-space:nowrap;}
 .mxr-chg{display:inline-flex;align-items:center;gap:6px;}
 .mxr-chg .l{color:var(--muted);font-size:12px;}
@@ -978,12 +983,12 @@ html.mx .mx-card-t{display:flex;align-items:baseline;justify-content:space-betwe
 html.mx .mx-card-t .mx-card-a{font:500 12px/1.2 var(--font);text-transform:none;letter-spacing:0;}
 
 /* ---------- athlete: title ---------- */
-html.mx .mx-athlete .head_section{background:none!important;border:0!important;margin:2px 0 14px!important;padding:0!important;height:auto!important;}
-html.mx .mx-athlete .head_section h2{display:flex!important;align-items:center;gap:10px;font:700 26px/1.2 var(--font)!important;letter-spacing:-.01em;color:var(--text)!important;margin:0!important;padding:0!important;border:0!important;background:none!important;height:auto!important;}
-html.mx .mx-athlete .head_section h2 > a{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:8px;background:var(--surface);border:1px solid var(--border);}
-html.mx .mx-athlete .head_section h2 > a:hover{border-color:var(--accent);}
-html.mx .mx-athlete .head_section h2 > a .mx-ic{color:var(--muted);}
-html.mx .mx-athlete .head_section h2 > a:hover .mx-ic{color:var(--accent);}
+html.mx .head_section{background:none!important;border:0!important;margin:2px 0 14px!important;padding:0!important;height:auto!important;}
+html.mx .head_section h2{display:flex!important;align-items:center;gap:10px;font:700 26px/1.2 var(--font)!important;letter-spacing:-.01em;color:var(--text)!important;margin:0!important;padding:0!important;border:0!important;background:none!important;height:auto!important;}
+html.mx .head_section h2 > a{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:8px;background:var(--surface);border:1px solid var(--border);}
+html.mx .head_section h2 > a:hover{border-color:var(--accent);}
+html.mx .head_section h2 > a .mx-ic{color:var(--muted);}
+html.mx .head_section h2 > a:hover .mx-ic{color:var(--accent);}
 html.mx .mx-athlete .head_section .id{font:500 12px var(--font)!important;color:var(--muted)!important;background:var(--surface2);border:1px solid var(--border);padding:3px 8px;border-radius:999px;}
 html.mx .mx-athlete .head_section .bookmark{margin-left:auto;float:none!important;position:static!important;}
 
@@ -2732,8 +2737,6 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
       return c;
     };
     // previous/next arrows -> chevrons
-    $('.head_section img.arrow_left', mid)?.replaceWith(svgIcon('chevL', 16));
-    $('.head_section img.arrow_right', mid)?.replaceWith(svgIcon('chevR', 16));
     // profile: photo + info tiles
     const hero = rows.find((r) => r.querySelector('.face_area'));
     if (hero) {
@@ -2988,6 +2991,9 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
   };
 
   function decorateIcons() {
+    // previous/next arrows in the athlete pages' header -> chevrons
+    $$('.head_section img.arrow_left').forEach((im) => im.replaceWith(svgIcon('chevL', 16)));
+    $$('.head_section img.arrow_right').forEach((im) => im.replaceWith(svgIcon('chevR', 16)));
     // ---- logo ----
     const logo = $('#header img.logo');
     if (logo && !$('#header .mx-logo')) {
@@ -3077,6 +3083,10 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
    * ------------------------------------------------------------------ */
   function rightColumn() {
     const cols = $$('#right_section, #right_part');
+    // the box the site leaves empty (another club's athlete not on the market): hide it
+    cols.forEach((col) => $$(':scope > .market, :scope > .coach', col).forEach((box) => {
+      if (!box.textContent.trim() && !box.querySelector('img, input, select, button, a, svg')) box.classList.add('mx-empty-box');
+    }));
     // forms whose visible controls are just inputs/selects/buttons -> one row
     cols.forEach((col) => $$('form', col).forEach((f) => {
       const vis = Array.from(f.children).filter((c) => !c.matches('input[type=hidden], script'));
