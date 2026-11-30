@@ -1632,7 +1632,8 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
   const pathOf = (href) => { try { return new URL(href, location.href).pathname; } catch (e) { return ''; } };
   function shortcutTarget(sc) {
     const a = $$('#left_section a, #header a, .page_bar a, .page_bar_main a, .page_bar_youth a').find((x) => sc.re.test(pathOf(x.href)));
-    return { href: a ? a.href : new URL(sc.url, location.origin).href, label: a ? (a.title || a.textContent).replace(/\(\d+\)/, '').replace(/\s+/g, ' ').trim() || t('kbNames')[sc.n] : t('kbNames')[sc.n] };
+    // the home link is the logo, so its name comes from UI+
+    return { href: a ? a.href : new URL(sc.url, location.origin).href, label: a && sc.n !== 'home' ? (a.title || a.textContent).replace(/\(\d+\)/, '').replace(/\s+/g, ' ').trim() || t('kbNames')[sc.n] : t('kbNames')[sc.n] };
   }
   const shortcutFor = (href) => { const p = pathOf(href); return SHORTCUTS.find((sc) => sc.re.test(p)) || null; };
   const kbd = (...keys) => h('span', { class: 'mx-keys' }, keys.map((k) => h('kbd', {}, k)));
@@ -1647,7 +1648,7 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
       h('div', { class: 'mx-set-h' }, h('span', {}, svgIcon('zap', 18), t('kbTitle')), h('button', { class: 'mx-set-x', title: t('palClose'), onclick: close }, '×')),
       h('div', { class: 'mx-set-body' },
         h('div', { class: 'mx-set-sub' }, t('kbGeneral')),
-        moduleOn('palette') ? row(h('span', {}, kbd('Ctrl', 'K'), ' ', kbd('/')), t('palette')) : null,
+        moduleOn('palette') ? row(h('span', {}, kbd('Ctrl', 'K'), ' ', kbd('/')), t('palette').replace(/\s*\(.*\)\s*$/, '')) : null,
         row(kbd('?'), t('kbTitle')),
         row(kbd('Esc'), t('kbClose')),
         h('div', { class: 'mx-set-sub' }, t('kbGoTo')),
