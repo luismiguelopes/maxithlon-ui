@@ -2,6 +2,14 @@
 
 All notable changes to Maxithlon UI+. Versions follow [semver](https://semver.org/): fixes bump the patch number, new features bump the minor number.
 
+## [1.17.1] — 2026-11-30
+
+### Fixed
+- Athlete subpages (transfers, results, rankings, moments of glory…) use the same header as the athlete page: bold title with previous/next chevrons instead of the old arrows and dotted line.
+- Another club's athlete who is not on the market no longer shows an empty box in the right column.
+- The buttons on the site's newer pages (message drafts and trash, the bid history's "latest bids") follow the theme instead of the beige legacy style.
+- Date fields (message search) follow the theme, with the dark date picker in the dark theme.
+
 ## [1.17.0] — 2026-11-30
 
 ### Added

@@ -25,7 +25,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 
 ## 1.7 — Robustness and languages (left over)
 
-- [ ] **Injured athlete page**: check the layout when an athlete is injured (no injured athlete was available to test 1.4 or 1.7).
+- [x] **Injured athlete page**: checked in 1.17.1 (the injury shows in the profile card); another club's athlete no longer gets an empty box in the right column.
 - [x] **Athlete radar with the game in English**: only the roster average was missing (it was stored by group name); fixed in 1.10.
 
 ## 1.8 — Home and navigation
@@ -34,7 +34,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 - [x] **Sidebar**: collapsible sections and an icon-only mode.
 - [x] **Messages** restyled (lists, empty state, send form and editor).
 - [x] **Settings / user pages** restyled (user details, options, password, symbol, profile).
-- [ ] **Messages with content**: check unread rows and the conversation view once there are messages (the inbox, sent and archive were empty when 1.8 was built).
+- [ ] **Messages with content**: check unread rows and the conversation view once there are messages (still empty in 1.17.1). The site has since added a search form, drafts and trash: their buttons and date fields follow the theme since 1.17.1.
 
 ## 1.9 — League and competitions
 
@@ -43,7 +43,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 - [x] Results and rankings pages with your athletes highlighted.
 - [x] "Moments of glory" and honours board restyled (records already had the generic table style).
 - [x] **League charts** (`grafici_serie.php`) redrawn as themed SVG in 1.10.
-- [ ] **League statistics** (`statistiche_serie.php`): fine while empty; check again once athletes have competed this season.
+- [ ] **League statistics** (`statistiche_serie.php`): fine while empty; check again once athletes have competed this season (still empty in 1.17.1).
 - [x] **Competitions list** (`lista_prossima.php`): the search form as a compact filter bar (1.10).
 
 ## 1.11–1.13 — Club pages
@@ -68,7 +68,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 - [x] Local snapshots of the roster (localStorage) to show skill changes between visits (1.14).
 - [x] Keyboard shortcuts beyond the palette (e.g. `g a` for Athletes, `g m` for Market) (1.15).
 - [ ] Mobile layout: on hold until someone asks for it in an issue. Userscripts only run on phones through Firefox for Android or Safari with a userscript extension, so few players would use it; the dashboards already fall back to one column below 900 px.
-- [ ] Market: athlete transfer history and bid history pages checked one by one (they get the generic table style so far).
+- [x] Market: athlete transfer history and bid history pages checked in 1.17.1: the athlete subpages share the modern header with chevrons; the bid history (one of the site's newer pages) gets themed buttons.
 - [x] Publish on [Greasy Fork](https://greasyfork.org/scripts/606889-maxithlon-ui).
 - [ ] Publish on OpenUserJS.
 - [ ] Optional data from other game pages via `fetch` (e.g. market data on the roster page). Needs a careful review against the game rules before starting.
