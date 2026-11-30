@@ -3840,7 +3840,8 @@ html.mx #middle_section table.results tr.mx-podium > td{background:rgba(212,160,
     const cell = (k) => R(k).cells[1];
     const label = (k) => (R(k).cells[0]?.textContent || '').replace(/:\s*$/, '').trim();
     const bold = (k) => cell(k).querySelector('b');
-    const num = (k) => toNum((bold(k) || cell(k)).textContent);
+    // the number before the unit only ("15 m<sup>2</sup>" must not read as 152)
+    const num = (k) => toNum(((bold(k) || cell(k)).textContent.split(/[^\d.,\s\u00a0]/)[0]));
     const unitOf = (k) => ((bold(k)?.textContent || '').replace(/^[\d\s.,]+/, '').replace(/\(.*\)/, '').trim()).replace(/^m2$/, 'm²');
     const extra = (k) => Array.from(cell(k).childNodes).filter((n) => n !== bold(k)).map((n) => n.textContent).join(' ').replace(/[()]/g, '').replace(/\s+/g, ' ').trim();
 
