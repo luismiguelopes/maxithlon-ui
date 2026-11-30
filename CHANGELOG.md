@@ -2,6 +2,13 @@
 
 All notable changes to Maxithlon UI+. Versions follow [semver](https://semver.org/): fixes bump the patch number, new features bump the minor number.
 
+## [1.15.0] — 2026-11-30
+
+### Added
+- Keyboard shortcuts: press `g` and then a letter to go to a page: `h` home, `a` athletes, `y` academy, `c` coaches, `t` training, `d` training results, `r` relays, `s` stadium, `f` finances, `x` last transactions, `m` market, `l` league, `j` youth championship, `k` calendar, `p` competitions, `i` messages. A small hint shows while the second key is awaited. Pages are found by their address, so the shortcuts work in any site language.
+- `?` opens the list of shortcuts, with the pages named as in the site's menu. The list is also in the command palette, and the palette shows each page's shortcut next to it.
+- Shortcuts do nothing while you type in a field or while a UI+ window is open, and can be turned off in the settings ("Keyboard shortcuts").
+
 ## [1.14.0] — 2026-11-30
 
 ### Added

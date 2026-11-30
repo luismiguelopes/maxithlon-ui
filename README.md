@@ -28,6 +28,7 @@ It only changes how pages **look**. It never submits forms, makes extra requests
 - **Collapsible page intros**: the long explanation at the top of each page shows one line until you expand it.
 - **Settings panel** (gear in the dock): theme, accent color, comfortable or compact density, full or icon-only menu, and each module on or off. If a page changes and a panel can't load, UI+ shows a short notice and leaves the original page in place.
 - **Command palette** (`Ctrl+K` or `/`): jump to any page in the menu, top bar or current page tabs. Recently used pages come first.
+- **Keyboard shortcuts**: `g` then a letter goes to a page (`g a` Athletes, `g m` Market, `g f` Finances, `g l` League, `g t` Training and more); `?` lists them all. They are shown next to the pages in the palette, do nothing while you type in a field, and can be turned off in the settings.
 - **Roster dashboard** (`Athletes` page):
   - summary cards (gender split, average age and MAXID, athletes not training, fan risk, injuries, for sale, without coach);
   - filters by group, gender and status, plus search by name or country;

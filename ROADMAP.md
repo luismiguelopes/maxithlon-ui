@@ -19,6 +19,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 - **1.12:** training results dashboard; academy athletes with the roster panel; relays as team cards; the site's newer pages (staff) at full width.
 - **1.13:** athlete development as a skill history chart; athlete comparison (radar overlay) and a training overview on the Athletes list.
 - **1.14:** roster history: skill changes since an earlier visit on the Athletes list.
+- **1.15:** keyboard shortcuts (`g` + letter, `?` for the list).
 
 ## 1.7 — Robustness and languages (left over)
 
@@ -63,7 +64,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 ## Later / ideas
 
 - [x] Local snapshots of the roster (localStorage) to show skill changes between visits (1.14).
-- [ ] Keyboard shortcuts beyond the palette (e.g. `g a` for Athletes, `g m` for Market).
+- [x] Keyboard shortcuts beyond the palette (e.g. `g a` for Athletes, `g m` for Market) (1.15).
 - [ ] Mobile layout.
 - [ ] Market: athlete transfer history and bid history pages checked one by one (they get the generic table style so far).
 - [x] Publish on [Greasy Fork](https://greasyfork.org/scripts/606889-maxithlon-ui).
