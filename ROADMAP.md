@@ -67,7 +67,7 @@ Pages already redesigned: **Athletes list** (roster dashboard), **athlete page**
 
 - [x] Local snapshots of the roster (localStorage) to show skill changes between visits (1.14).
 - [x] Keyboard shortcuts beyond the palette (e.g. `g a` for Athletes, `g m` for Market) (1.15).
-- [ ] Mobile layout.
+- [ ] Mobile layout: on hold until someone asks for it in an issue. Userscripts only run on phones through Firefox for Android or Safari with a userscript extension, so few players would use it; the dashboards already fall back to one column below 900 px.
 - [ ] Market: athlete transfer history and bid history pages checked one by one (they get the generic table style so far).
 - [x] Publish on [Greasy Fork](https://greasyfork.org/scripts/606889-maxithlon-ui).
 - [ ] Publish on OpenUserJS.
