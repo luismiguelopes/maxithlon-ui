@@ -2,6 +2,16 @@
 
 All notable changes to Maxithlon UI+. Versions follow [semver](https://semver.org/): fixes bump the patch number, new features bump the minor number.
 
+## [1.16.0] — 2026-11-30
+
+### Added
+- Training page: tiles for the athletes who train this week, how many have a coach, personalized plans, plans that do not add up to 100% and rows changed but not saved yet (click a tile to jump to the first such row).
+- Training page: the coaches' standard plans as stacked bars, one per coach with their group, the share of each skill and how many athletes follow the plan.
+- Training page: skill values colored 0–20, the training fields restyled (fields that follow the coach's plan are muted), each row's plan total (red when it is not 100%) and a "not saved" mark until the row's own button saves it. The site's selects, fields and buttons are not replaced or moved, so the page saves exactly as before; "Show original" brings back the plain tables.
+
+### Fixed
+- UI+ buttons are never submit buttons. On the Training page the site attaches its save handler to every submit button on the page, including UI+'s own (it failed before sending anything, but no longer gets the chance).
+
 ## [1.15.0] — 2026-11-30
 
 ### Added
